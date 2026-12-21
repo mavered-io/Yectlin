@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yectlin | by MAVERED — Estudio de Software & Arquitectura Digital</title>
+  <meta name="description" content="Yectlin | by MAVERED — Estudio de ingeniería de software y experiencias digitales de autor. Sitios interactivos de alta gama, dashboards y sistemas de control de datos sin plantillas genéricas.">
+
+  <!-- Open Graph & Social Media Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yectlin | by MAVERED — Software & Arquitectura Digital">
+  <meta property="og:description" content="Sitios web interactivos y sistemas de control de datos a la medida sin plantillas. Velocidad ultra-rápida, diseño de impacto y código 100% propietario.">
+  <meta property="og:locale" content="es_MX">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Fonts: Space Grotesk & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23E12D39'/%3E%3Cpath d='M8.5 8h4.2l3.3 6.2L19.3 8h4.2L18 17.8V24h-4v-6.2L8.5 8z' fill='%23FFFFFF'/%3E%3Ccircle cx='25.5' cy='7.5' r='2.3' fill='%2316A085'/%3E%3C/svg%3E" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Film Grain Texture Layer -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ==========================================================================
+       NAVBAR FLOTANTE (GLASSMORPHISM)
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container-wide">
+      <nav class="nav-shell" aria-label="Navegación principal">
+        <!-- Brand Logo -->
+        <a href="#inicio" class="brand-logo">
+          <div class="logo-glyph" aria-hidden="true"><span class="btn-text">Y</span></div>
+          <span class="brand-title">Yectlin</span>
+          <span class="brand-separator">|</span>
+          <span class="brand-badge-author">by MAVERED</span>
+        </a>
+
+        <!-- Desktop Menu Links -->
+        <ul class="nav-links">
+          <li><a href="#filosofia" class="nav-link">Filosofía</a></li>
+          <li><a href="#sobre-mavered" class="nav-link">Sobre MAVERED</a></li>
+          <li><a href="#paquetes" class="nav-link">Servicios</a></li>
+          <li><a href="#garantias" class="nav-link">Garantías</a></li>
+          <li><a href="#portafolio" class="nav-link">Portafolio</a></li>
+        </ul>
+
+        <!-- Right Action Button -->
+        <div class="nav-actions">
+          <!-- Dossier PDF Button (Ficha Corporativa) -->
+          <button id="btnNavDossier" class="btn-nav-dossier" type="button" title="Descargar Ficha Técnica Corporativa (PDF)">
+            <span class="btn-text">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+              <span>Ficha PDF</span>
+            </span>
+          </button>
+
+          <a href="#contacto" class="btn-nav-cta" data-open-modal>
+            <span class="btn-text">
+              <span>Iniciar Proyecto</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </span>
+          </a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button class="mobile-nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-menu-drawer" aria-hidden="true">
+    <div>
+      <div class="brand-logo" style="margin-bottom: 2.5rem;">
+        <div class="logo-glyph">Y</div>
+        <span class="brand-title">Yectlin</span>
+        <span class="brand-badge-author">by MAVERED</span>
+      </div>
+      <ul class="mobile-menu-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#filosofia">Filosofía</a></li>
+        <li><a href="#sobre-mavered">Sobre MAVERED</a></li>
+        <li><a href="#paquetes">Servicios</a></li>
+        <li><a href="#garantias">Garantías</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+      </ul>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 1rem;">
+      <button id="btnMobileDossier" class="btn-secondary" type="button" style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; width: 100%;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+        <span>Descargar Ficha Corporativa (PDF)</span>
+      </button>
+      <a href="#contacto" class="btn-primary" data-open-modal>
+        <span class="btn-text">Iniciar Proyecto</span>
+      </a>
+      <p style="font-size: 0.8rem; color: var(--gris-muted);">Desarrollo arquitectónico sin plantillas.</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         HERO DINÁMICO
+         ========================================================================== -->
+    <section id="inicio" class="hero-section">
+      <!-- Interactive Architectural Kinetic Mesh Canvas -->
+      <canvas id="hero-canvas"></canvas>
+
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Column: Copy & CTAs -->
+          <div class="hero-copy">
+            <div class="hero-meta-strip">
+              <span class="eyebrow">
+                <span class="eyebrow-dot"></span>
+                Estudio Digital Yectlin
+              </span>
+              <span class="hero-badge-tag">Diseño a la Medida</span>
+              <span class="hero-badge-tag">Sin Plantillas</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="reveal-line">Construimos</span>
+              <span class="reveal-line"><span class="word-highlight-orange">lo excelente</span> en</span>
+              <span class="reveal-line">código <span class="word-highlight-jade">de precisión.</span></span>
+            </h1>
+
+            <p class="hero-description">
+              En <strong>Yectlin</strong> diseñamos y programamos páginas web rápidas y sistemas a la medida para negocios reales. Desde tu carta de presentación y catálogos en línea hasta paneles privados de control hechos directamente por <strong>MAVERED</strong>.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#paquetes" class="btn-primary" data-open-modal>
+                <span class="btn-text">
+                  Cotizar Proyecto
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </a>
+
+              <a href="#portafolio" class="btn-secondary">
+                <span>Ver Obras Recientes</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+              </a>
+            </div>
+
+            <div class="hero-trust-bar">
+              <div class="trust-avatars" aria-hidden="true">
+                <div class="avatar-pill avatar-1">M</div>
+                <div class="avatar-pill avatar-2">Y</div>
+              </div>
+              <div class="trust-text" id="heroTrustLabel">
+                <strong>Proyectos reales en operación</strong> desarrollados directamente por MAVERED, sin intermediarios.
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Architectural Live Code Console -->
+          <div class="hero-visual-card">
+            <!-- Floating Stat Badges -->
+            <div class="floating-stat-badge stat-top-right">
+              <div class="stat-icon-wrap icon-jade">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <div>
+                <div class="stat-metric">100/100</div>
+                <div class="stat-label">Carga Rápida Móvil y PC</div>
+              </div>
+            </div>
+
+            <div class="floating-stat-badge stat-bottom-left">
+              <div class="stat-icon-wrap icon-orange">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </div>
+              <div>
+                <div class="stat-metric">100% Propio</div>
+                <div class="stat-label">Sin Rentas Mensuales</div>
+              </div>
+            </div>
+
+            <!-- Terminal Mockup with Live Typewriter -->
+            <div class="console-terminal">
+              <div class="console-header">
+                <div class="console-dots">
+                  <div class="console-dot dot-red"></div>
+                  <div class="console-dot dot-yellow"></div>
+                  <div class="console-dot dot-green"></div>
+                </div>
+                <div class="console-file-name">TuProyecto.resumen.js</div>
+                <div style="display: flex; align-items: center; gap: 0.6rem;">
+                  <button id="replayTerminalBtn" class="console-replay-btn" type="button" title="Volver a escribir el resumen">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
+                    <span>Repetir</span>
+                  </button>
+                  <div class="console-badge">BY MAVERED</div>
+                </div>
+              </div>
+
+              <div class="console-body" id="heroCodeBody">
+                <div class="code-line"><span class="line-num">01</span><span><span class="code-kw">const</span> <span class="code-fn">tuProyecto</span> = {</span></div>
+                <div class="code-line"><span class="line-num">02</span><span>&nbsp;&nbsp;<span class="code-prop">estudio</span>: <span class="code-str">'Yectlin'</span>,</span></div>
+                <div class="code-line"><span class="line-num">03</span><span>&nbsp;&nbsp;<span class="code-prop">creador</span>: <span class="code-str">'MAVERED'</span>,</span></div>
+                <div class="code-line"><span class="line-num">04</span><span>&nbsp;&nbsp;<span class="code-prop">loQueRecibes</span>: [</span></div>
+                <div class="code-line"><span class="line-num">05</span><span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-str">'Velocidad de carga en menos de 1 segundo'</span>,</span></div>
+                <div class="code-line"><span class="line-num">06</span><span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-str">'Panel de control hecho a tu operación'</span>,</span></div>
+                <div class="code-line"><span class="line-num">07</span><span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-str">'Diseño exclusivo sin plantillas repetidas'</span>,</span></div>
+                <div class="code-line"><span class="line-num">08</span><span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-str">'Propiedad total sin rentas mensuales'</span></span></div>
+                <div class="code-line"><span class="line-num">09</span><span>&nbsp;&nbsp;],</span></div>
+                <div class="code-line"><span class="line-num">10</span><span>&nbsp;&nbsp;<span class="code-prop">resultado</span>: <span class="code-str">'Más clientes y operaciones automatizadas'</span></span></div>
+                <div class="code-line"><span class="line-num">11</span><span>};</span></div>
+              </div>
+
+              <!-- Live Compilation Status Bar -->
+              <div class="console-status-bar" id="heroConsoleStatusBar">
+                <div class="console-status-left">
+                  <span class="console-status-led" aria-hidden="true"></span>
+                  <span class="console-status-metrics">
+                    <span id="consoleBuildTime">✓ Carga &lt; 1s</span>
+                    <span class="console-status-sep">|</span>
+                    <span>Celular y PC</span>
+                    <span class="console-status-sep">|</span>
+                    <span>Sin rentas</span>
+                  </span>
+                </div>
+                <div class="console-status-state">Estado: <strong id="consoleStatusLabel">Listo para publicar</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metrics Strip with Live GSAP Counters -->
+        <div class="metrics-strip">
+          <div class="metrics-grid">
+            <div class="metric-item">
+              <div class="metric-number-wrap">
+                <span class="metric-number" data-target="99.9" data-metric="uptime">0</span>
+                <span class="metric-suffix">%</span>
+              </div>
+              <p class="metric-desc">Tasa de fidelidad y estabilidad operativa</p>
+            </div>
+
+            <div class="metric-item">
+              <div class="metric-number-wrap">
+                <span class="metric-number" data-target="100" data-metric="custom">0</span>
+                <span class="metric-suffix">%</span>
+              </div>
+              <p class="metric-desc">Código a la medida sin plantillas prefabricadas</p>
+            </div>
+
+            <div class="metric-item">
+              <div class="metric-number-wrap">
+                <span class="metric-suffix" id="metricProjectsPrefix">+</span>
+                <span class="metric-number" data-target="2" data-metric="projects" id="metricProjectsNumber">0</span>
+              </div>
+              <p class="metric-desc">Sistemas y experiencias desplegadas con éxito</p>
+            </div>
+
+            <div class="metric-item">
+              <div class="metric-number-wrap">
+                <span class="metric-suffix">&lt;</span>
+                <span class="metric-number" data-target="1.2" data-metric="speed">0</span>
+                <span class="metric-suffix">s</span>
+              </div>
+              <p class="metric-desc">Tiempo promedio de carga inicial en navegación</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         FILOSOFÍA Y ESENCIA (EDITORIAL ASIMÉTRICA)
+         ========================================================================== -->
+    <section id="filosofia" class="filosofia-section">
+      <div class="container">
+        <div class="filosofia-grid">
+          <!-- Left: Editorial Quote Card -->
+          <div class="filosofia-quote-card">
+            <div class="brand-essence-box">
+              <div class="brand-essence-word">
+                Yectlin
+                <span class="brand-essence-tag">Lo Bien Hecho</span>
+              </div>
+              <div class="brand-essence-subtitle">
+                Estándar de excelencia técnica, precisión arquitectónica y desarrollo de autor sin plantillas genéricas.
+              </div>
+            </div>
+
+            <blockquote class="filosofia-body-quote">
+              "No programamos para acumular archivos en un servidor; concebimos herramientas que otorgan soberanía tecnológica y belleza tangible a cada cliente. La elegancia visual carece de valor si no está cimentada sobre código inquebrantable."
+            </blockquote>
+
+            <div class="author-seal">
+              <div class="author-avatar" aria-label="MAVERED">M</div>
+              <div class="author-info">
+                <h4>MAVERED</h4>
+                <p>Director Técnico & Creador de Yectlin</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Manifesto Pillars -->
+          <div class="filosofia-content">
+            <span class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              Nuestra Esencia
+            </span>
+            <h2 class="section-heading-sm">
+              Diseño de autor respaldado por ingeniería de alto rendimiento.
+            </h2>
+            <p class="filosofia-lead">
+              El mercado está saturado de soluciones prefabricadas que envejecen en meses y limitan el crecimiento de tu negocio. En Yectlin cada proyecto es una obra arquitectónica digital única.
+            </p>
+
+            <div class="pillars-list">
+              <div class="pillar-item">
+                <div class="pillar-icon-box">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                </div>
+                <div class="pillar-text">
+                  <h3>Cero Plantillas, Cero Ataduras</h3>
+                  <p>Un sitio web ultraligero que carga en menos de un segundo, retiene a tus visitantes desde el primer clic y posiciona a tu empresa por encima de tu competencia en Google.</p>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-icon-box">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                </div>
+                <div class="pillar-text">
+                  <h3>Sistemas de Datos Hechos a Tu Operación</h3>
+                  <p>Si tu negocio requiere controlar almacenes, métricas en tiempo real o transacciones masivas, desarrollamos paneles administrativos hechos exactamente como tu empresa opera.</p>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-icon-box">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+                </div>
+                <div class="pillar-text">
+                  <h3>Respaldo Directo y Profesional</h3>
+                  <p>Hablas directamente conmigo, quien diseña y programa tu proyecto de principio a fin, sin intermediarios ni vendedores.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ACERCA DE MAVERED (SOBRE EL CREADOR & ARQUITECTO TÉCNICO)
+         ========================================================================== -->
+    <section id="sobre-mavered" class="about-mavered-section">
+      <div class="container">
+        <div class="mavered-layout-grid">
+          <!-- Columna Izquierda: Tarjeta de Perfil & Firma -->
+          <div class="mavered-profile-card">
+            <div class="profile-header-badge">
+              <span class="eyebrow" style="margin-bottom: 0;">
+                <span class="eyebrow-dot"></span>
+                Fundador &amp; Creador
+              </span>
+              <span class="status-live-tag">● Activo en Proyectos</span>
+            </div>
+
+            <div class="profile-avatar-wrap">
+              <div class="avatar-monogram-ring">
+                <span class="avatar-letter">M</span>
+              </div>
+              <div class="profile-identity">
+                <h3 class="profile-name">MAVERED</h3>
+                <span class="profile-role">Desarrollador Web &amp; Sistemas</span>
+                <span class="profile-agency">Creador de Yectlin Studio</span>
+              </div>
+            </div>
+
+            <div class="profile-bio-quote">
+              "Cada software que desarrollo lleva mi firma personal. No creo en las soluciones genéricas ni en las plantillas prefabricadas que atan a los clientes; construyo herramientas digitales con precisión, velocidad y belleza para que tu negocio crezca con soberanía tecnológica."
+            </div>
+
+            <div class="profile-meta-pills">
+              <div class="meta-pill-item">
+                <strong>100%</strong>
+                <small>Código Propietario</small>
+              </div>
+              <div class="meta-pill-item">
+                <strong>Trato</strong>
+                <small>Directo sin intermediarios</small>
+              </div>
+              <div class="meta-pill-item">
+                <strong>Garantía</strong>
+                <small>30 Días VIP</small>
+              </div>
+            </div>
+
+            <div class="profile-social-strip">
+              <a href="https://wa.me/5215514152961" target="_blank" rel="noopener" class="profile-social-link" style="flex: 1; justify-content: center;" title="Hablar por WhatsApp">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span>WhatsApp Personal &bull; <span data-wa-number-label>55 1415 2961</span></span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Información Importante y Principios de MAVERED -->
+          <div class="mavered-info-content">
+            <span class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              Sello de Autoría
+            </span>
+            <h2 class="section-title" style="margin-bottom: 1.2rem;">Detrás de Yectlin: Mi Compromiso Contigo</h2>
+            <p class="section-subtitle" style="margin-bottom: 2.5rem; text-align: left;">
+              Soy desarrollador de software y creador de MAVERED. Fundé Yectlin bajo un principio inquebrantable: hacer las cosas con excelencia (<em>lo bien hecho</em>). Aquí tienes lo que necesitas saber sobre cómo trabajo:
+            </p>
+
+            <div class="mavered-points-grid">
+              <!-- Punto 1 -->
+              <div class="mavered-point-card">
+                <div class="point-num-badge">01</div>
+                <div>
+                  <h4 class="point-title">Trato Directo con Quien Diseña y Programa</h4>
+                  <p class="point-desc">
+                    En las agencias tradicionales hablas con vendedores y ejecutivos de cuenta que no entienden de desarrollo. En Yectlin tratas directamente conmigo: yo analizo tus requerimientos, diseño tu interfaz y construyo tu plataforma de principio a fin.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Punto 2 -->
+              <div class="mavered-point-card">
+                <div class="point-num-badge">02</div>
+                <div>
+                  <h4 class="point-title">Cero Plantillas Repetidas</h4>
+                  <p class="point-desc">
+                    No revendo plantillas genéricas de WordPress ni temas inflados de complementos lentos. Cada sitio o sistema de control de datos es una solución pensada exactamente para tu negocio, logrando velocidades de carga menores a un segundo.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Punto 3 -->
+              <div class="mavered-point-card">
+                <div class="point-num-badge">03</div>
+                <div>
+                  <h4 class="point-title">Transparencia y Respaldo 1 a 1</h4>
+                  <p class="point-desc">
+                    Trabajamos con acuerdo formal, anticipo estructurado del 50%, revisiones claras por hito y 30 días de garantía con acompañamiento técnico activo para que nunca te sientas desprotegido tras el estreno.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Punto 4 -->
+              <div class="mavered-point-card">
+                <div class="point-num-badge">04</div>
+                <div>
+                  <h4 class="point-title">Soberanía Total de tu Proyecto</h4>
+                  <p class="point-desc">
+                    Todo lo que construimos es 100% tuyo. Te entrego el control absoluto de tus accesos, información y archivos sin mensualidades forzosas ni licencias de software cautivas.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Especialidades con costo de referencia -->
+            <div class="mavered-extra-block">
+              <h4 class="mavered-extra-title">¿Qué hago y desde cuánto cuesta?</h4>
+              <div class="mavered-chip-row">
+                <span class="mavered-chip">Página de presentación &bull; desde $1,500</span>
+                <span class="mavered-chip">Catálogo y web completa &bull; desde $2,900</span>
+                <span class="mavered-chip">Herramientas web (como PDF) &bull; ~$2,500 – $3,500</span>
+                <span class="mavered-chip">Portales de reportes y control &bull; ~$4,800 – $5,500</span>
+                <span class="mavered-chip">Inventarios, citas y clientes &bull; desde $5,500</span>
+                <span class="mavered-chip">Panel administrativo con login &bull; desde $4,800</span>
+                <span class="mavered-chip">Envíos directo a WhatsApp &bull; Incluido</span>
+              </div>
+            </div>
+
+            <!-- Proceso de trabajo -->
+            <div class="mavered-extra-block">
+              <h4 class="mavered-extra-title">Así trabajamos juntos</h4>
+              <ol class="mavered-process">
+                <li><strong>Conversación inicial por chat (sin costo)</strong><span>Platicamos por WhatsApp sobre tu negocio, tus metas y lo que necesitas resolver.</span></li>
+                <li><strong>Propuesta y cotización cerrada</strong><span>Precio fijo, alcance claro y fechas de entrega por escrito.</span></li>
+                <li><strong>Diseño y desarrollo por etapas</strong><span>Ves avances reales cada semana y me das tu retroalimentación directo en chat.</span></li>
+                <li><strong>Lanzamiento y acompañamiento</strong><span>Publicamos tu proyecto y te respaldo 30 días con soporte directo.</span></li>
+              </ol>
+            </div>
+
+            <!-- Datos rápidos -->
+            <div class="mavered-extra-block mavered-facts">
+              <div class="mavered-fact-item is-accent">
+                <span class="mavered-fact-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </span>
+                <span>Ciudad de México &bull; Atención remota en todo el país</span>
+              </div>
+              <div class="mavered-fact-item">
+                <span class="mavered-fact-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </span>
+                <span>Respuesta rápida en menos de 24 horas hábiles</span>
+              </div>
+              <div class="mavered-fact-item">
+                <span class="mavered-fact-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                </span>
+                <span>Lunes a sábado &bull; Trato y seguimiento 100% por WhatsApp</span>
+              </div>
+              <div class="mavered-fact-item is-accent">
+                <span class="mavered-fact-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </span>
+                <span>Cupo limitado de proyectos al mes para garantizar calidad</span>
+              </div>
+            </div>
+
+            <div style="margin-top: 2.2rem; display: flex; gap: 1.2rem; flex-wrap: wrap;">
+              <a href="#contacto" class="btn-primary" data-open-modal>
+                <span class="btn-text">
+                  Iniciar Conversación con MAVERED
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </a>
+              <a href="#portafolio" class="btn-secondary">
+                <span>Explorar Obras Creadas</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAQUETES DE SERVICIO // FORMATO ARQUITECTÓNICO PLUS
+         ========================================================================== -->
+    <section id="paquetes" class="services-section plus-pricing-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Planes &amp; Precios Claros
+          </span>
+          <h2 class="section-title">Soluciones Digitales Claras y a Tu Alcance</h2>
+          <p class="section-subtitle">
+            Precios justos y transparentes, sin rentas mensuales obligatorias. Tu página es 100% tuya y pagas 50% al iniciar y 50% cuando revisas el trabajo terminado.
+          </p>
+
+          <!-- Luxury Trust Badges Strip -->
+          <div class="plus-trust-strip">
+            <span class="plus-trust-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--verde-jade)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Pesos Mexicanos (MXN) • Precio Fijo</span>
+            </span>
+            <span class="plus-trust-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--verde-jade)" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              <span>Pagas en 2 partes: 50% Anticipo / 50% al Entregar</span>
+            </span>
+            <span class="plus-trust-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--verde-jade)" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span>30 Días de Soporte y Ajustes con MAVERED</span>
+            </span>
+            <span class="plus-trust-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--naranja-tezontle)" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <span>Tu Sitio 100% Tuyo (Sin Rentas Mensuales)</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="packages-grid plus-packages-grid">
+          <!-- PLAN 01: Página Web de Presentación -->
+          <div class="package-card plus-tier-card" data-tier="Nivel 1 - Página Web de Presentación">
+            <div class="plus-card-header">
+              <div class="plus-tier-badge">PLAN 01 // ESENCIAL</div>
+              <h3 class="card-title" data-tier-title="1">Página Web de Presentación</h3>
+              <p class="card-summary">
+                Ideal si estás empezando o quieres que te encuentren en Google y redes. Muestra quién eres, tus servicios y recibe mensajes directo en tu WhatsApp.
+              </p>
+            </div>
+
+            <!-- Plus Price Display Box -->
+            <div class="plus-price-container">
+              <div class="plus-price-row">
+                <span class="plus-currency">$</span>
+                <span class="plus-amount" data-price-tier="1">1,500</span>
+                <span class="plus-period">MXN</span>
+              </div>
+              <div class="plus-price-meta">
+                <span class="plus-split-badge">50% Anticipo • 50% Entrega</span>
+                <span class="plus-time-badge">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-tier-time="1">4 a 6 días hábiles</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Features Deliverables Checklist -->
+            <div class="plus-deliverables-box">
+              <span class="plus-deliverables-title">¿Qué incluye este plan?</span>
+              <ul class="card-features-list plus-features-list">
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Diseño único pensado para tu negocio (1 página completa bien organizada)</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Se ve perfecto en celular, tablet y computadora</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Botón y formulario conectado directo a tu WhatsApp personal</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Mapa de ubicación, horarios, galería de fotos y enlaces a tus redes</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Carga súper rápida y preparada para aparecer en búsquedas de Google</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="plus-tech-why">
+              <strong>¿Por qué cuesta $1,500?</strong>
+              <p>Es una página directa de 1 sola vista pensada para presentar tu negocio y recibir mensajes en WhatsApp. Toma pocos días armarla y por eso es la opción más accesible.</p>
+            </div>
+
+            <div class="card-bottom plus-card-bottom">
+              <button class="btn-card-select plus-select-btn" data-open-modal data-tier="Nivel 1 - Página Web de Presentación">
+                <span>Elegir Plan 01 Esencial</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- PLAN 02: Web Completa & Catálogo (MÁS SOLICITADO) -->
+          <div class="package-card is-featured plus-tier-card plus-card-featured" data-tier="Nivel 2 - Web Completa & Catálogo">
+            <span class="tier-liquid-sheen" aria-hidden="true"></span>
+            <div class="card-badge-ribbon plus-flag-ribbon">★ MÁS SOLICITADO ★</div>
+            <div class="plus-card-header">
+              <div class="plus-tier-badge plus-badge-featured">PLAN 02 // NEGOCIO &amp; CATÁLOGO</div>
+              <h3 class="card-title" data-tier-title="2">Web Completa &amp; Catálogo</h3>
+              <p class="card-summary">
+                Para negocios que quieren mostrar varios servicios o productos con más detalle, animaciones modernas y que el cliente te pida fácil por WhatsApp.
+              </p>
+            </div>
+
+            <!-- Plus Price Display Box -->
+            <div class="plus-price-container plus-price-featured">
+              <div class="plus-price-row">
+                <span class="plus-currency" style="color: var(--naranja-tezontle);">$</span>
+                <span class="plus-amount" data-price-tier="2">2,900</span>
+                <span class="plus-period">MXN</span>
+              </div>
+              <div class="plus-price-meta">
+                <span class="plus-split-badge plus-badge-orange">50% Anticipo • 50% Entrega</span>
+                <span class="plus-time-badge plus-time-orange">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-tier-time="2">7 a 12 días hábiles</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Features Deliverables Checklist -->
+            <div class="plus-deliverables-box">
+              <span class="plus-deliverables-title">¿Qué incluye este plan?</span>
+              <ul class="card-features-list plus-features-list">
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Varias secciones o páginas organizadas (Inicio, Servicios, Catálogo, Contacto)</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Catálogo interactivo de productos o trabajos con filtros fáciles de usar</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Animaciones modernas y suaves que hacen que tu marca destaque</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Botones de cotización o pedido rápido directo a tu WhatsApp</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>30 días de acompañamiento por WhatsApp para ajustes y dudas</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="plus-tech-why is-featured">
+              <strong>¿Por qué cuesta $2,900?</strong>
+              <p>Lleva varias secciones conectadas, catálogo o funciones interactivas y animaciones personalizadas para que tu marca destaque más. Requiere más horas de diseño y trabajo a detalle.</p>
+            </div>
+
+            <div class="card-bottom plus-card-bottom">
+              <button class="btn-card-select plus-select-btn plus-btn-featured" data-open-modal data-tier="Nivel 2 - Web Completa & Catálogo">
+                <span>Elegir Plan 02 Completo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- PLAN 03: Sistema Web a Medida -->
+          <div class="package-card plus-tier-card" data-tier="Nivel 3 - Sistema Web a Medida">
+            <div class="plus-card-header">
+              <div class="plus-tier-badge">PLAN 03 // CONTROL &amp; PANEL PRIVADO</div>
+              <h3 class="card-title" data-tier-title="3">Sistema Web a Medida</h3>
+              <p class="card-summary">
+                Para administrar tu negocio por dentro: entras con usuario y contraseña para llevar control de clientes, pedidos, citas o inventario en un solo lugar.
+              </p>
+            </div>
+
+            <!-- Plus Price Display Box -->
+            <div class="plus-price-container">
+              <div class="plus-price-row">
+                <span class="plus-currency">$</span>
+                <span class="plus-amount" data-price-tier="3">5,500</span>
+                <span class="plus-period">MXN</span>
+              </div>
+              <div class="plus-price-meta">
+                <span class="plus-split-badge">50% Anticipo • 50% Entrega</span>
+                <span class="plus-time-badge">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-tier-time="3">14 a 20 días hábiles</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Features Deliverables Checklist -->
+            <div class="plus-deliverables-box">
+              <span class="plus-deliverables-title">¿Qué incluye este plan?</span>
+              <ul class="card-features-list plus-features-list">
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Panel de administración privado con acceso protegido por usuario y contraseña</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Registro y control de clientes, ventas, citas o inventario</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Toda tu información queda guardada, ordenada y respaldada automáticamente</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Alertas y resúmenes conectados directo a tu WhatsApp</span>
+                </li>
+                <li class="feature-item">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>El sistema es 100% tuyo: sin rentas mensuales ni comisiones ocultas</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="plus-tech-why">
+              <strong>¿Por qué cuesta $5,500?</strong>
+              <p>No es solo una página para mostrar información: incluye acceso privado con usuario y contraseña para llevar control real de clientes, ventas o citas y ahorrar horas de trabajo cada semana.</p>
+            </div>
+
+            <div class="card-bottom plus-card-bottom">
+              <button class="btn-card-select plus-select-btn" data-open-modal data-tier="Nivel 3 - Sistema Web a Medida">
+                <span>Cotizar Plan 03 Sistema</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         DIFERENCIA REAL (COMPARATIVA SIMPLE Y CLARA)
+         ========================================================================== -->
+    <section class="benchmark-section">
+      <div class="container">
+        <div class="benchmark-card-shell">
+          <div style="max-width: 650px;">
+            <span class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              Así de Claro
+            </span>
+            <h2 class="section-title">La diferencia de trabajar conmigo</h2>
+            <p class="section-subtitle">
+              Sin enredos técnicos ni letras chiquitas. Así se compara tu página hecha aquí frente a las opciones comunes.
+            </p>
+          </div>
+
+          <div class="simple-compare-grid">
+            <div class="simple-compare-card is-common">
+              <div class="simple-compare-head">
+                <span class="simple-compare-tag is-muted">Páginas comunes o plantillas</span>
+                <h3>Lo que suele pasar afuera</h3>
+              </div>
+              <ul class="simple-compare-list">
+                <li>
+                  <span class="compare-icon is-fail" aria-hidden="true">✕</span>
+                  <span>Se ven iguales a cientos de páginas y no destacan tu negocio</span>
+                </li>
+                <li>
+                  <span class="compare-icon is-fail" aria-hidden="true">✕</span>
+                  <span>Tardan en abrir en el celular y el cliente termina saliéndose</span>
+                </li>
+                <li>
+                  <span class="compare-icon is-fail" aria-hidden="true">✕</span>
+                  <span>Te cobran mensualidades para siempre o extra por cada ajuste</span>
+                </li>
+                <li>
+                  <span class="compare-icon is-fail" aria-hidden="true">✕</span>
+                  <span>Nadie responde rápido cuando necesitas una corrección o duda</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="simple-compare-card is-yectlin">
+              <div class="simple-compare-head">
+                <span class="simple-compare-tag is-jade">★ Conmigo en Yectlin</span>
+                <h3>Lo que recibes aquí</h3>
+              </div>
+              <ul class="simple-compare-list">
+                <li>
+                  <span class="compare-icon is-pass" aria-hidden="true">✓</span>
+                  <span>Diseño hecho desde cero para que tu marca se vea única y confiable</span>
+                </li>
+                <li>
+                  <span class="compare-icon is-pass" aria-hidden="true">✓</span>
+                  <span>Abre al instante en cualquier celular y lleva directo a tu WhatsApp</span>
+                </li>
+                <li>
+                  <span class="compare-icon is-pass" aria-hidden="true">✓</span>
+                  <span>Pagas una sola vez (50% al empezar y 50% al entregar), cero rentas</span>
+                </li>
+                <li>
+                  <span class="compare-icon is-pass" aria-hidden="true">✓</span>
+                  <span>Trato directo conmigo por WhatsApp y 30 días de respaldo incluidos</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         GARANTÍAS DE TRABAJO (EXECUTIVE INTEGRITY BLOCK)
+         ========================================================================== -->
+    <section id="garantias" class="guarantees-section">
+      <div class="container">
+        <div class="guarantees-wrapper">
+          <div style="max-width: 650px;">
+            <span class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              Compromiso Ejecutivo
+            </span>
+            <h2 class="section-title">Reglas de Juego Claras. Cero Ambigüedades.</h2>
+            <p class="section-subtitle">
+              Trabajar con Yectlin y MAVERED significa contar con un protocolo formal de entregables, hitos auditables y protección total de tu inversión.
+            </p>
+          </div>
+
+          <div class="guarantees-grid">
+            <div class="guarantee-card">
+              <div class="guarantee-num">50 / 50</div>
+              <h3 class="guarantee-title">50% de Anticipo Formal</h3>
+              <p class="guarantee-desc">
+                Iniciamos de inmediato con el 50% inicial tras formalizar el contrato. El 50% restante se liquida únicamente cuando la plataforma esté aprobada y lista para producción.
+              </p>
+            </div>
+
+            <div class="guarantee-card">
+              <div class="guarantee-num">03 Rnd</div>
+              <h3 class="guarantee-title">Límite de Revisiones</h3>
+              <p class="guarantee-desc">
+                3 rondas estructuradas de retroalimentación detallada por fase. Mantenemos el proyecto en tiempo, evitando desviaciones que retrasen tu lanzamiento comercial.
+              </p>
+            </div>
+
+            <div class="guarantee-card">
+              <div class="guarantee-num">30 Días</div>
+              <h3 class="guarantee-title">Soporte Técnico VIP Post-Entrega</h3>
+              <p class="guarantee-desc">
+                Un mes completo de acompañamiento técnico directo sin costo adicional para resolver ajustes menores, monitorear estabilidad y garantizar funcionamiento óptimo.
+              </p>
+            </div>
+
+            <div class="guarantee-card">
+              <div class="guarantee-num">100%</div>
+              <h3 class="guarantee-title">Propiedad Absoluta del Código</h3>
+              <p class="guarantee-desc">
+                Todo el repositorio, credenciales y documentación arquitectónica te pertenecen por completo desde el día uno. Sin mensualidades cautivas por código.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PORTAFOLIO ("ÚNETE A NUESTRA FAMILIA // SALA DE PRUEBAS EN VIVO")
+         ========================================================================== -->
+    <section id="portafolio" class="portfolio-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Sala de Pruebas &amp; Casos Reales
+          </span>
+          <h2 class="section-title">Únete a Nuestra Familia</h2>
+          <p class="section-subtitle">
+            Conoce mis sistemas y aplicaciones reales en operación; solicita acceso a una demostración privada por WhatsApp.
+          </p>
+
+          <!-- Interactive Category Filter Bar -->
+          <div class="portfolio-filter-bar" id="portfolioFilterBar">
+            <button class="portfolio-filter-btn is-active" data-filter="all" type="button">
+              <span id="portfolioAllCount">Todas las Soluciones (2)</span>
+            </button>
+            <button class="portfolio-filter-btn" data-filter="saas" type="button">
+              <span>Sistemas &amp; Automatización</span>
+            </button>
+            <button class="portfolio-filter-btn" data-filter="web" type="button">
+              <span>Aplicaciones &amp; Web</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Proyecto 1: StreamVault • Portal Oficial de Reportes (Demo Privada Bajo Solicitud) -->
+          <article class="project-card" data-category="saas" data-project-id="proj_streamvault_reports">
+            <div class="project-image-box" data-open-drawer="proj_streamvault_reports" style="cursor:pointer;" title="Demo privada bajo solicitud">
+              <span class="project-badge-pill is-locked">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                Demo Privada
+              </span>
+              <div class="project-preview-scene" style="padding: 1.45rem; background: radial-gradient(circle at top right, #1D2432 0%, #0E1015 100%);">
+                <div class="project-preview-auto">
+                  <div class="auto-mock-chrome">
+                    <div style="display:flex; gap:5px;">
+                      <span class="mock-dot mock-dot-red" style="width:7px;height:7px;"></span>
+                      <span class="mock-dot mock-dot-yellow" style="width:7px;height:7px;"></span>
+                      <span class="mock-dot mock-dot-green" style="width:7px;height:7px;"></span>
+                    </div>
+                    <span class="auto-mock-url">🔒 acceso-privado.yectlin</span>
+                    <span style="font-size:0.62rem; color:#FBBF24; font-weight:700;">🔒 Protegido</span>
+                  </div>
+                  <div class="auto-mock-canvas">
+                    <div>
+                      <div class="auto-mock-kicker">Sistema Web &amp; Automatización</div>
+                      <div class="auto-mock-title">StreamVault • Portal de Reportes</div>
+                    </div>
+                    <div class="auto-mock-bars">
+                      <div class="auto-mock-card"><span style="width:78%;"></span><small></small></div>
+                      <div class="auto-mock-card"><span style="width:92%;"></span><small style="background:rgba(225,45,57,0.75);"></small></div>
+                      <div class="auto-mock-card"><span style="width:65%;"></span><small></small></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta-row">
+                <span class="project-category">Sistema Web &amp; Automatización</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">StreamVault • Portal de Reportes</h3>
+              <div class="project-price-pill">Costo estimado: <strong>~$4,800 – $5,500 MXN (Plan 03)</strong></div>
+              <p class="project-desc">
+                Portal oficial para levantar reportes y gestionar reposiciones de cuentas digitales de forma ordenada, evitando confusiones y mensajes perdidos.
+              </p>
+              <div class="project-why-box">
+                <strong>¿Por qué tiene este costo?</strong> Porque funciona como un sistema privado completo con seguimiento de casos, control de atención y reposiciones diarias, mucho más amplio que una página informativa.
+              </div>
+              <div class="project-lock-notice">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <span>Herramienta protegida: solicita acceso de demostración directa por WhatsApp.</span>
+              </div>
+              <div class="project-tech-stack">
+                <span class="tech-tag">Gestión de Reportes</span>
+                <span class="tech-tag">Reposición de Cuentas</span>
+                <span class="tech-tag">Seguimiento en Línea</span>
+                <span class="tech-tag">Acceso Web Directo</span>
+              </div>
+              <div class="project-dual-actions">
+                <a href="https://wa.me/5215514152961?text=%C2%A1Hola%20MAVERED!%20Vi%20StreamVault%20%E2%80%A2%20Portal%20de%20Reportes%20en%20Yectlin%20y%20me%20gustar%C3%ADa%20solicitar%20acceso%20para%20ver%20una%20demo%20o%20cotizar%20uno%20similar." target="_blank" rel="noopener" class="btn-project-hybrid-demo is-lock-btn" style="text-decoration:none;">
+                  <span class="btn-text">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    <span>Pedir Demo por WhatsApp &rarr;</span>
+                  </span>
+                </a>
+                <div class="project-secondary-links">
+                  <button class="project-link-action" data-open-drawer="proj_streamvault_reports" type="button">
+                    <span>Caso Técnico</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: PDF Studio (Demo Privada Bajo Solicitud) -->
+          <article class="project-card" data-category="web" data-project-id="proj_pdf_studio">
+            <div class="project-image-box" data-open-drawer="proj_pdf_studio" style="cursor:pointer;" title="Demo privada bajo solicitud">
+              <span class="project-badge-pill is-locked">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                Demo Privada
+              </span>
+              <div class="project-preview-scene" style="padding: 1.45rem; background: radial-gradient(circle at top right, #1D2432 0%, #0E1015 100%);">
+                <div class="project-preview-auto">
+                  <div class="auto-mock-chrome">
+                    <div style="display:flex; gap:5px;">
+                      <span class="mock-dot mock-dot-red" style="width:7px;height:7px;"></span>
+                      <span class="mock-dot mock-dot-yellow" style="width:7px;height:7px;"></span>
+                      <span class="mock-dot mock-dot-green" style="width:7px;height:7px;"></span>
+                    </div>
+                    <span class="auto-mock-url">🔒 acceso-privado.yectlin</span>
+                    <span style="font-size:0.62rem; color:#FBBF24; font-weight:700;">🔒 Protegido</span>
+                  </div>
+                  <div class="auto-mock-canvas">
+                    <div>
+                      <div class="auto-mock-kicker">Aplicación Web de Productividad</div>
+                      <div class="auto-mock-title">PDF Studio — Maquetador &amp; Foliador</div>
+                    </div>
+                    <div class="auto-mock-bars">
+                      <div class="auto-mock-card"><span style="width:78%;"></span><small></small></div>
+                      <div class="auto-mock-card"><span style="width:92%;"></span><small style="background:rgba(225,45,57,0.75);"></small></div>
+                      <div class="auto-mock-card"><span style="width:65%;"></span><small></small></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta-row">
+                <span class="project-category">Aplicación Web de Productividad</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">PDF Studio — Maquetador &amp; Foliador</h3>
+              <div class="project-price-pill">Costo estimado: <strong>~$2,500 – $2,900 MXN (Plan 02)</strong></div>
+              <p class="project-desc">
+                Suelta tus hojas y recibe un PDF listo al instante: junta fotos, imágenes o archivos en un solo documento limpio y con foliado oficial automático.
+              </p>
+              <div class="project-why-box">
+                <strong>¿Por qué tiene este costo?</strong> Porque permite subir varios formatos de archivo, reordenar hojas con el ratón, elegir tamaños de hoja y estampar folios listos en segundos sin instalar programas.
+              </div>
+              <div class="project-lock-notice">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <span>Herramienta protegida: solicita acceso de demostración directa por WhatsApp.</span>
+              </div>
+              <div class="project-tech-stack">
+                <span class="tech-tag">JPG, PNG, PDF y TIFF</span>
+                <span class="tech-tag">Foliado de Expedientes</span>
+                <span class="tech-tag">Carta / A4 / Oficio</span>
+                <span class="tech-tag">Uso Instantáneo</span>
+              </div>
+              <div class="project-dual-actions">
+                <a href="https://wa.me/5215514152961?text=%C2%A1Hola%20MAVERED!%20Vi%20PDF%20Studio%20en%20Yectlin%20y%20me%20gustar%C3%ADa%20solicitar%20acceso%20para%20ver%20una%20demo%20o%20cotizar%20uno%20similar." target="_blank" rel="noopener" class="btn-project-hybrid-demo is-lock-btn" style="text-decoration:none;">
+                  <span class="btn-text">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    <span>Pedir Demo por WhatsApp &rarr;</span>
+                  </span>
+                </a>
+                <div class="project-secondary-links">
+                  <button class="project-link-action" data-open-drawer="proj_pdf_studio" type="button">
+                    <span>Caso Técnico</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Join Family Callout Banner -->
+        <div class="join-family-banner">
+          <div class="join-family-copy">
+            <span class="eyebrow" style="background: rgba(255,255,255,0.1); color: #FFF; border-color: rgba(255,255,255,0.2);">
+              <span class="eyebrow-dot" style="background: var(--naranja-tezontle); box-shadow: 0 0 10px var(--naranja-tezontle);"></span>
+              Colaboración Exclusiva
+            </span>
+            <h3>¿Listo para que tu empresa tenga el software que realmente merece?</h3>
+            <p>
+              Aceptamos un número limitado de proyectos simultáneos para garantizar dedicación total, código impecable y cumplimiento estricto de fechas de entrega.
+            </p>
+          </div>
+          <div>
+            <a href="#contacto" class="btn-primary" data-open-modal style="white-space: nowrap;">
+              <span class="btn-text">
+                Postular Mi Proyecto
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PREGUNTAS FRECUENTES (FAQ INTERACTIVO)
+         ========================================================================== -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Claridad Total
+          </span>
+          <h2 class="section-title">Preguntas Frecuentes</h2>
+          <p class="section-subtitle">
+            Todo lo que necesitas saber antes de iniciar tu plataforma con Yectlin y MAVERED.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question-btn" type="button">
+              <span>¿Qué información o materiales necesito entregar para empezar?</span>
+              <span class="faq-icon-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <p>Solo requerimos la visión general de tu negocio, tu logotipo (si cuentas con uno) y los datos de contacto que deseas mostrar. Si no cuentas con textos redactados o fotografías listas, te orientamos y apoyamos estructurando los contenidos sin costo adicional.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question-btn" type="button">
+              <span>¿Cómo funciona el esquema de pago 50% anticipo y 50% al entregar?</span>
+              <span class="faq-icon-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <p>Abonas el 50% inicial para dar arranque inmediato a la fase de diseño y desarrollo. El 50% restante se liquida únicamente cuando el sitio o sistema esté 100% terminado, probado por ti y listo para publicarse en tu dominio.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question-btn" type="button">
+              <span>¿El sitio web o sistema me pertenecerá al 100%?</span>
+              <span class="faq-icon-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <p>Sí, absolutamente. Te entregamos todas las credenciales de administración, código fuente y documentación. No cobramos mensualidades forzosas de mantenimiento ni rentas por el código.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question-btn" type="button">
+              <span>¿Qué incluye la garantía de 30 días de soporte técnico VIP?</span>
+              <span class="faq-icon-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <p>Durante el primer mes posterior al estreno de tu plataforma, MAVERED te acompaña directamente para resolver cualquier duda operativa, realizar ajustes menores y asegurar que todo funcione de manera perfecta y estable.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question-btn" type="button">
+              <span>¿Puedo añadir más páginas o módulos a futuro?</span>
+              <span class="faq-icon-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <p>Por supuesto. Al estar construido con arquitectura limpia y modular, tu sitio o sistema puede escalar cuando tu negocio lo demande: pasarelas de pago, nuevos catálogos o paneles de inventario sin necesidad de rehacer nada desde cero.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER EJECUTIVO (GRIS OBSIDIANA #1E1E1E)
+       ========================================================================== -->
+  <footer id="contacto" class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Brand Info Column -->
+        <div class="footer-brand-col">
+          <a href="#inicio" class="brand-logo" style="color: #FFFFFF;">
+            <div class="logo-glyph">Y</div>
+            <span class="brand-title" style="color: #FFFFFF;">Yectlin</span>
+            <span class="brand-separator" style="color: rgba(255,255,255,0.3);">|</span>
+            <span class="brand-badge-author">by MAVERED</span>
+          </a>
+          <p>
+            Desarrollo web y sistemas a la medida. Creamos páginas rápidas, claras y 100% tuyas, con trato directo por WhatsApp.
+          </p>
+
+          <div class="live-status-pill">
+            <span class="status-dot-active"></span>
+            <span>Atención activa por WhatsApp</span>
+            <span>•</span>
+            <span id="mexicoTimeClock">--:-- CDMX</span>
+          </div>
+        </div>
+
+        <!-- Links Navigation -->
+        <div>
+          <h4 class="footer-col-title">Estructura</h4>
+          <ul class="footer-links-list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#filosofia">Nuestra Filosofía</a></li>
+            <li><a href="#sobre-mavered">Sobre MAVERED</a></li>
+            <li><a href="#paquetes">Niveles de Servicio</a></li>
+            <li><a href="#garantias">Garantía 50/50 y Soporte</a></li>
+            <li><a href="#portafolio">Portafolio de Obras</a></li>
+            <li><button id="btnFooterDossier" class="footer-dossier-btn" type="button">📄 Ficha Técnica Corporativa (PDF)</button></li>
+          </ul>
+        </div>
+
+        <!-- Services Hierarchy -->
+        <div>
+          <h4 class="footer-col-title">Soluciones</h4>
+          <ul class="footer-links-list">
+            <li><a href="#paquetes">Sitios Web de Alto Impacto</a></li>
+            <li><a href="#paquetes">Paneles y Control de Datos</a></li>
+            <li><a href="#paquetes">Automatización de Operaciones</a></li>
+            <li><a href="#paquetes">Optimización de Velocidad y Ventas</a></li>
+            <li><a href="#paquetes">Consultoría y Dirección Técnica</a></li>
+          </ul>
+        </div>
+
+        <!-- Direct Executive Contact -->
+        <div>
+          <h4 class="footer-col-title">Contacto Directo</h4>
+          <div class="footer-contact-info">
+            <div class="contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <a href="https://wa.me/5215514152961" target="_blank" rel="noopener">WhatsApp Directo (<span data-wa-number-label>55 1415 2961</span>)</a>
+            </div>
+            <div class="contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>Ciudad de México &bull; Atención en todo México</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar & Signature -->
+      <div class="footer-bottom-bar">
+        <div class="footer-copy-text">
+          &copy; 2026 Yectlin Studio. Todos los derechos reservados. Software de autor concebido para la excelencia.
+        </div>
+
+        <div class="signature-badge">
+          <span>Designed &amp; Developed by</span>
+          <strong>MAVERED</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       DRAWER DESLIZANTE DE CASO DE ESTUDIO
+       ========================================================================== -->
+  <div id="caseStudyDrawer" class="drawer-backdrop" aria-hidden="true" role="dialog">
+    <div class="drawer-panel" data-lenis-prevent>
+      <div class="drawer-header">
+        <div>
+          <span class="eyebrow" id="drawerCategory">Sistema Web &amp; Automatización</span>
+          <h3 class="modal-title" id="drawerTitle">StreamVault • Portal de Reportes</h3>
+        </div>
+        <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Cerrar detalles">&times;</button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="drawer-metrics-strip">
+          <div class="drawer-metric-card">
+            <div class="drawer-metric-num" id="drawerMetric1">24/7</div>
+            <div class="drawer-metric-label" id="drawerLabel1">Portal en Línea</div>
+          </div>
+          <div class="drawer-metric-card">
+            <div class="drawer-metric-num" id="drawerMetric2">100%</div>
+            <div class="drawer-metric-label" id="drawerLabel2">Control Central</div>
+          </div>
+          <div class="drawer-metric-card">
+            <div class="drawer-metric-num" id="drawerMetric3">Web</div>
+            <div class="drawer-metric-label" id="drawerLabel3">Acceso Web</div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="drawer-section-title">El Reto del Negocio</h4>
+          <p id="drawerChallenge" style="color: #4B5563; line-height: 1.65; font-size: 0.95rem;">
+            Organizar en un solo sistema la recepción de reportes y la reposición de cuentas digitales sin perder control en conversaciones dispersas.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="drawer-section-title">Solución Entregada</h4>
+          <p id="drawerSolution" style="color: #4B5563; line-height: 1.65; font-size: 0.95rem; margin-bottom: 1rem;">
+            Portal web disponible en línea para administrar reportes, dar seguimiento y agilizar reposiciones de forma ordenada y rápida.
+          </p>
+          <div class="drawer-feature-pill-list" id="drawerStackPills">
+            <span class="drawer-feature-pill">Gestión de Reportes</span>
+            <span class="drawer-feature-pill">Reposición de Cuentas</span>
+            <span class="drawer-feature-pill">Seguimiento en Línea</span>
+            <span class="drawer-feature-pill">Acceso Web Directo</span>
+          </div>
+        </div>
+
+        <div style="padding-top: 1.5rem; border-top: 1px solid var(--borde-light); display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="#contacto" class="btn-primary" id="drawerCtaBtn" style="flex: 1; text-align: center; min-width: 220px;">
+            <span class="btn-text">
+              Cotizar un Sistema Similar
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="btn-secondary" id="drawerDemoBtn" style="flex: 1; text-align: center; min-width: 220px; font-size: 0.9rem; padding: 0.85rem 1.2rem;">
+            <span>Pedir Demostración Privada</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL COTIZADOR / INICIAR PROYECTO
+       ========================================================================== -->
+  <div id="quoteModal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-window" data-lenis-prevent>
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.5rem;">
+            <span class="eyebrow-dot"></span>
+            Trato Directo
+          </span>
+          <h3 class="modal-title">Cotizar con MAVERED</h3>
+        </div>
+        <button class="modal-close-btn" data-close-modal aria-label="Cerrar modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <form id="projectQuoteForm">
+          <div class="form-group">
+            <label class="form-label" for="clientName">Nombre Completo o Empresa</label>
+            <input type="text" id="clientName" class="form-input" placeholder="Ej. Rodrigo Silva" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="serviceTierSelect">Nivel de Proyecto de Interés</label>
+            <select id="serviceTierSelect" class="form-select">
+              <option value="Nivel 1 - Página Web de Presentación">Plan 01 — Página Web de Presentación ($1,500 MXN)</option>
+              <option value="Nivel 2 - Web Completa & Catálogo" selected>Plan 02 — Web Completa & Catálogo ($2,900 MXN)</option>
+              <option value="Nivel 3 - Sistema Web a Medida">Plan 03 — Sistema Web a Medida ($5,500 MXN)</option>
+              <option value="Consultoría / Proyecto a Medida Especial">Otro proyecto especial a la medida</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="clientMessage">Cuéntanos sobre tu visión y objetivos</label>
+            <textarea id="clientMessage" class="form-textarea" placeholder="Describe brevemente las funcionalidades clave, número de secciones o integración requerida..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary modal-submit-btn">
+            <span class="btn-text">
+              Enviar Cotización por WhatsApp
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL DOSSIER EJECUTIVO // FICHA TÉCNICA DESCARGABLE EN PDF (FEATURE 5)
+       ========================================================================== -->
+  <div id="dossierModal" class="dossier-modal-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="dossier-backdrop" id="dossierBackdrop"></div>
+    <div class="dossier-window">
+      <!-- Top Chrome Bar -->
+      <div class="dossier-chrome">
+        <div class="dossier-chrome-info">
+          <span class="dossier-tag">DOCUMENTO OFICIAL // PROPUESTA CORPORATIVA</span>
+          <h3 class="dossier-chrome-title">Ficha Técnica &amp; Servicios Ejecutivos • Yectlin Studio</h3>
+        </div>
+        <div class="dossier-chrome-actions">
+          <button id="btnPrintDossier" class="btn-dossier-download" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            <span>Guardar / Imprimir PDF</span>
+          </button>
+          <button id="closeDossierBtn" class="dossier-close-btn" aria-label="Cerrar ficha técnica">&times;</button>
+        </div>
+      </div>
+
+      <!-- Área Imprimible Editorial (Carta / A4 Formal) -->
+      <div class="dossier-scroll-viewport" data-lenis-prevent>
+        <div class="dossier-document" id="dossierPrintArea">
+          <!-- Membrete Ejecutivo -->
+          <div class="dossier-header-strip">
+            <div class="dossier-brand-col">
+              <div class="dossier-logo">
+                <span class="dossier-logo-glyph">Y</span>
+                <div>
+                  <h2 class="dossier-brand-name">Yectlin Studio</h2>
+                  <span class="dossier-brand-sub">Ingeniería Digital &amp; Software de Autor</span>
+                </div>
+              </div>
+              <p class="dossier-meta-slogan">Desarrollo arquitectónico a medida. Código 100% propietario y soberanía tecnológica.</p>
+            </div>
+
+            <div class="dossier-folio-col">
+              <div class="dossier-folio-box">
+                <div><strong>FOLIO:</strong> YCT-CORP-2026-MX</div>
+                <div><strong>EMISIÓN:</strong> Actualizado 2026</div>
+                <div><strong>DIRECCIÓN:</strong> MAVERED (Creador de Yectlin)</div>
+                <div><strong>SEDE:</strong> CDMX / Atención en México</div>
+              </div>
+            </div>
+          </div>
+
+          <hr class="dossier-divider">
+
+          <!-- Resumen de Filosofía y Compromiso -->
+          <div class="dossier-section">
+            <h4 class="dossier-section-title">01. Propuesta de Valor &amp; Protocolo de Ingeniería</h4>
+            <p class="dossier-p">
+              En <strong>Yectlin</strong> concebimos plataformas de alto rendimiento sin emplear plantillas prefabricadas, CMS vulnerables ni dependencias que aten tu negocio a suscripciones mensuales obligatorias. Cada entrega cuenta con arquitectura limpia, velocidad certificada (&lt; 0.8s) y trato directo con el arquitecto de software <strong>MAVERED</strong>.
+            </p>
+            <div class="dossier-pillars-grid">
+              <div class="dossier-pillar-card">
+                <strong>100% Código Propietario</strong>
+                <span>El proyecto y toda tu información pertenecen 100% a tu empresa sin rentas ocultas.</span>
+              </div>
+              <div class="dossier-pillar-card">
+                <strong>Garantía Formal 50% / 50%</strong>
+                <span>Se inicia con 50% de anticipo y el saldo se liquida contra entrega y aprobación final.</span>
+              </div>
+              <div class="dossier-pillar-card">
+                <strong>Soporte VIP 30 Días</strong>
+                <span>Acompañamiento técnico directo con MAVERED post-lanzamiento para máxima tranquilidad.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Matriz de Servicios y Precios Oficiales -->
+          <div class="dossier-section">
+            <h4 class="dossier-section-title">02. Catálogo Claro de Planes y Precios</h4>
+            <div class="dossier-tiers-table">
+              <!-- Tier 1 -->
+              <div class="dossier-tier-row">
+                <div class="dossier-tier-main">
+                  <div class="dossier-tier-code">PLAN 01 // ESENCIAL</div>
+                  <h5 data-tier-title="1">Página Web de Presentación</h5>
+                  <p>Tu negocio en internet bien presentado: diseño único para celular y computadora, mapa, servicios y contacto directo a WhatsApp.</p>
+                  <small>Entrega estimada: <strong data-tier-time="1">4 a 6 días hábiles</strong></small>
+                </div>
+                <div class="dossier-tier-pricing">
+                  <span class="dossier-currency">$</span>
+                  <span class="dossier-num" data-price-tier="1">1,500</span>
+                  <span class="dossier-mxn">MXN</span>
+                  <div class="dossier-split-tag">50% / 50%</div>
+                </div>
+              </div>
+
+              <!-- Tier 2 -->
+              <div class="dossier-tier-row is-featured-row">
+                <div class="dossier-tier-main">
+                  <div class="dossier-tier-code" style="color: var(--naranja-tezontle);">PLAN 02 // NEGOCIO &amp; CATÁLOGO (MÁS SOLICITADO)</div>
+                  <h5 data-tier-title="2">Web Completa &amp; Catálogo</h5>
+                  <p>Varias secciones organizadas, catálogo interactivo de productos o trabajos, animaciones modernas y pedidos directo a tu WhatsApp.</p>
+                  <small>Entrega estimada: <strong data-tier-time="2">7 a 12 días hábiles</strong></small>
+                </div>
+                <div class="dossier-tier-pricing">
+                  <span class="dossier-currency" style="color: var(--naranja-tezontle);">$</span>
+                  <span class="dossier-num" data-price-tier="2">2,900</span>
+                  <span class="dossier-mxn">MXN</span>
+                  <div class="dossier-split-tag" style="color: var(--naranja-tezontle); background: rgba(225,45,57,0.12);">50% / 50%</div>
+                </div>
+              </div>
+
+              <!-- Tier 3 -->
+              <div class="dossier-tier-row">
+                <div class="dossier-tier-main">
+                  <div class="dossier-tier-code">PLAN 03 // CONTROL &amp; PANEL PRIVADO</div>
+                  <h5 data-tier-title="3">Sistema Web a Medida</h5>
+                  <p>Panel privado con usuario y contraseña para llevar clientes, citas, ventas o inventario con tu información respaldada y sin rentas mensuales.</p>
+                  <small>Entrega estimada: <strong data-tier-time="3">14 a 20 días hábiles</strong></small>
+                </div>
+                <div class="dossier-tier-pricing">
+                  <span class="dossier-currency">$</span>
+                  <span class="dossier-num" data-price-tier="3">5,500</span>
+                  <span class="dossier-mxn">MXN</span>
+                  <div class="dossier-split-tag">50% / 50%</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Casos de Éxito & Tecnologías -->
+          <div class="dossier-section">
+            <h4 class="dossier-section-title">03. Proyectos Reales en Línea</h4>
+            <ul class="dossier-cases-list">
+              <li>
+                <strong>StreamVault • Portal de Reportes (Demo privada bajo solicitud):</strong> Sistema web oficial para levantar reportes y gestionar reposiciones de cuentas digitales de forma ordenada.
+              </li>
+              <li>
+                <strong>PDF Studio (Demo privada bajo solicitud):</strong> Aplicación web rápida para unir imágenes JPG/PNG, PDF y TIFF en un solo documento con foliado automático oficial.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Firma y Contacto Ejecutivo -->
+          <div class="dossier-footer-strip">
+            <div class="dossier-signature-block">
+              <div class="dossier-sig-line"></div>
+              <strong>MAVERED</strong>
+              <span>Desarrollador Web &bull; Fundador de Yectlin</span>
+              <small>WhatsApp Directo: <span data-wa-number-label>55 1415 2961</span></small>
+            </div>
+            <div class="dossier-contact-box">
+              <a href="https://wa.me/5215514152961" id="dossierWaLink" target="_blank" rel="noopener" class="dossier-contact-btn">
+                <span>Iniciar Conversación en WhatsApp &rarr;</span>
+              </a>
+              <div style="font-size: 0.72rem; color: #6B7280; margin-top: 0.4rem; text-align: right;">
+                Documento oficial emitido por Yectlin Studio &bull; México 2026
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SCRIPTS: GSAP 3 + ScrollTrigger + Lenis Smooth Scroll CDN + Custom Engine
+       ========================================================================== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="site-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
