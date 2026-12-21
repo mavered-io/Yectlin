@@ -1,13 +1,10 @@
-/**
- * YECTLIN | BY MAVERED — LUXURY DIGITAL ARCHITECTURE
- * Core Scripts: GSAP Animations, ScrollTrigger, Kinetic Canvas, Interactive Cards & Magnetic Cursor
- */
+/* codigo de yectlin xd */
 
-// ==========================================================================
-// CONFIGURACIÓN DE CONTACTO DIRECTO DE MAVERED
-// ==========================================================================
-// Coloca tu número de WhatsApp con código de país (ejemplo México: '5215512345678')
-// Si se deja vacío '', abrirá la ventana de chat de WhatsApp con el mensaje pre-cargado.
+// ...
+// whatsapp
+// ...
+// numero
+// link wa
 const YECTLIN_CONFIG = {
   whatsappNumber: '5215514152961',
   emailContact: ''
@@ -18,7 +15,6 @@ let yectlinLenis = null;
 function hasAnyOpenModal() {
   const modalIds = [
     'quoteModal',
-    'dossierModal',
     'caseStudyDrawer'
   ];
   const modalOpen = modalIds.some((id) => document.getElementById(id)?.classList.contains('is-open'));
@@ -224,7 +220,7 @@ function buildProjectPreviewMarkup(project) {
       </div>`;
   }
 
-  // Default: 'auto' architectural browser preview with real domain/URL or protected label
+  // vista auto
   const isLocked = Boolean(project.isPrivateDemo);
   const cleanDomain = isLocked
     ? 'acceso-privado.yectlin'
@@ -266,7 +262,7 @@ function renderDynamicPortfolio(data) {
   const projects = Array.isArray(data?.projects) ? data.projects : [];
   const visibleProjects = projects.filter((p) => p.visible !== false);
 
-  // Update portfolio filter buttons dynamically
+  // filtros
   const allCountEl = document.getElementById('portfolioAllCount');
   if (allCountEl) {
     allCountEl.textContent = `Todas las Soluciones (${visibleProjects.length})`;
@@ -432,7 +428,7 @@ function applySiteDataToDOM(data) {
   const counts = computeDisplayProjectCount(data);
   const metrics = data.metrics || {};
 
-  // 1. Metrics Strip Numbers
+  // text 1 numeros
   const projectsNumEl = document.querySelector('.metric-number[data-metric="projects"]');
   const projectsPrefixEl = document.getElementById('metricProjectsPrefix');
   const uptimeEl = document.querySelector('.metric-number[data-metric="uptime"]');
@@ -457,12 +453,12 @@ function applySiteDataToDOM(data) {
     if (metricsCounterHasRun) speedEl.textContent = String(metrics.loadTimeSeconds);
   }
 
-  // 3. Precios, títulos, tiempos y contacto desde site-data
+  // text 2 precios
   if (data.config) {
     applyLiveConfigToDOM(data.config);
   }
 
-  // 4. Re-render Dynamic Portfolio Cards & Refresh Interactions
+  // tarjetas
   renderDynamicPortfolio(data);
 
   if (typeof initCardSpotlightHover === 'function') initCardSpotlightHover();
@@ -471,7 +467,7 @@ function applySiteDataToDOM(data) {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  // Register GSAP plugins
+  // gsap
   if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
     gsap.registerPlugin(ScrollTrigger);
   }
@@ -501,14 +497,11 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeroCodeTypewriter();
   initFaqAccordion();
   initPortfolioFilters();
-  initExecutiveDossier();
   initGsapScrollAnimations();
   initHeroEntrance();
 });
 
-/* ==========================================================================
-   0. LENIS SMOOTH SCROLL + GSAP TICKER SYNC
-   ========================================================================== */
+// ...
 function initLenisScroll() {
   if (typeof Lenis === 'undefined') return;
 
@@ -535,7 +528,7 @@ function initLenisScroll() {
     requestAnimationFrame(rafLoop);
   }
 
-  // Smooth anchor scrolling using Lenis
+  // links suaves
   document.querySelectorAll('a[href^="#"]:not([data-open-modal]):not([data-sv-scroll])').forEach((anchor) => {
     anchor.addEventListener('click', (e) => {
       const targetId = anchor.getAttribute('href');
@@ -549,9 +542,7 @@ function initLenisScroll() {
   });
 }
 
-/* ==========================================================================
-   0B. HERO ENTRANCE REVEAL (INSTANT LOAD WITHOUT PRELOADER)
-   ========================================================================== */
+// ...
 function initHeroEntrance() {
   if (typeof gsap === 'undefined') return;
 
@@ -608,7 +599,7 @@ function initHeroEntrance() {
     }, '-=0.45');
 }
 
-/* Helper para sincronizar enlaces directos de WhatsApp en toda la página */
+/* whatsapp links */
 function formatWaDisplay(numStr) {
   const digits = String(numStr || '').replace(/[^0-9]/g, '');
   if (!digits) return '';
@@ -643,9 +634,7 @@ function initContactConfig() {
   }
 }
 
-/* ==========================================================================
-   2. HERO CANVAS 2.0: MALLA ARQUITECTÓNICA TENOCHTITLAN ISOMÉTRICA
-   ========================================================================== */
+// ...
 function initHeroCanvas() {
   const canvas = document.getElementById('hero-canvas');
   if (!canvas) return;
@@ -698,15 +687,15 @@ function initHeroCanvas() {
       grid.push(rowArr);
     }
 
-    // Build isometric architectural lattice + Tenochtitlan geometric crossbars
+    // puntos del fondo
     for (let r = 0; r < grid.length; r++) {
       for (let c = 0; c < grid[r].length; c++) {
         const curr = grid[r][c];
-        // Horizontal girder
+        // lineas
         if (c + 1 < grid[r].length) {
           edges.push([curr, grid[r][c + 1], (r + c) % 2 === 0 ? 'crimson' : 'jade']);
         }
-        // Isometric diagonals to next row
+        // diagonales
         if (r + 1 < grid.length) {
           const isEven = (r - 1) % 2 === 0;
           const leftNeighborCol = isEven ? c - 1 : c;
@@ -764,14 +753,14 @@ function initHeroCanvas() {
 
     const influenceRadius = 240;
 
-    // 1. Update vertex tension waves & illumination
+    // movimiento mouse
     for (let i = 0; i < vertices.length; i++) {
       const v = vertices[i];
       let targetX = v.ox;
       let targetY = v.oy;
       let targetGlow = 0;
 
-      // Subtle living architectural pulse wave
+      // pulso
       const ambientWave = Math.sin(v.ox * 0.012 + v.oy * 0.012 - animTime) * 1.6;
       targetY += ambientWave;
 
@@ -797,7 +786,7 @@ function initHeroCanvas() {
       v.glow += (targetGlow - v.glow) * 0.14;
     }
 
-    // 2. Draw structural isometric lattice lines
+    // dibujar lineas
     ctx.lineWidth = 0.75;
     for (let i = 0; i < edges.length; i++) {
       const a = vertices[edges[i][0]];
@@ -822,7 +811,7 @@ function initHeroCanvas() {
       ctx.stroke();
     }
 
-    // 3. Draw illuminated architectural vertices & geometric crosshairs
+    // dibujar puntos
     for (let i = 0; i < vertices.length; i++) {
       const v = vertices[i];
       if (v.glow > 0.08) {
@@ -830,13 +819,13 @@ function initHeroCanvas() {
         const rgb = isCrimson ? '225, 45, 57' : '22, 160, 133';
         const alpha = 0.25 + v.glow * 0.72;
 
-        // Glow halo
+        // brillo
         ctx.fillStyle = `rgba(${rgb}, ${(v.glow * 0.22).toFixed(3)})`;
         ctx.beginPath();
         ctx.arc(v.x, v.y, 4 + v.glow * 8, 0, Math.PI * 2);
         ctx.fill();
 
-        // Precision diamond core
+        // centro
         ctx.fillStyle = `rgba(${rgb}, ${alpha.toFixed(3)})`;
         const r = 1.8 + v.glow * 1.8;
         ctx.beginPath();
@@ -847,7 +836,7 @@ function initHeroCanvas() {
         ctx.closePath();
         ctx.fill();
 
-        // Architectural stepped crosshair on high-energy nodes
+        // detalle
         if (v.glow > 0.45) {
           ctx.strokeStyle = `rgba(${rgb}, ${(v.glow * 0.65).toFixed(3)})`;
           ctx.lineWidth = 0.85;
@@ -870,9 +859,7 @@ function initHeroCanvas() {
   renderMesh();
 }
 
-/* ==========================================================================
-   3. HEADER SCROLL & GLASSMORPHISM
-   ========================================================================== */
+// ...
 function initHeaderScroll() {
   const header = document.querySelector('.site-header');
   if (!header) return;
@@ -886,13 +873,11 @@ function initHeaderScroll() {
   }, { passive: true });
 }
 
-/* ==========================================================================
-   4. GSAP & SCROLLTRIGGER CHOREOGRAPHY
-   ========================================================================== */
+// ...
 function initGsapScrollAnimations() {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
 
-  // Parallax on Hero elements
+  // hero
   gsap.to('.hero-copy', {
     scrollTrigger: {
       trigger: '.hero-section',
@@ -914,7 +899,7 @@ function initGsapScrollAnimations() {
     y: -55
   });
 
-  // 6.1 Filosofía Editorial: Word-by-Word Text Scrubbing
+  // filosofia
   const quoteEl = document.querySelector('blockquote.filosofia-body-quote');
   if (quoteEl) {
     const rawText = quoteEl.textContent.trim();
@@ -941,6 +926,8 @@ function initGsapScrollAnimations() {
     );
   }
 
+  const isCompactViewport = window.innerWidth <= 980;
+
   gsap.from('.filosofia-quote-card', {
     scrollTrigger: {
       trigger: '.filosofia-section',
@@ -948,7 +935,8 @@ function initGsapScrollAnimations() {
       once: true
     },
     opacity: 0,
-    x: -40,
+    x: isCompactViewport ? 0 : -40,
+    y: isCompactViewport ? 28 : 0,
     duration: 1.0,
     ease: 'power3.out',
     clearProps: 'transform,opacity'
@@ -968,7 +956,7 @@ function initGsapScrollAnimations() {
     clearProps: 'transform,opacity'
   });
 
-  // 6.2 Sobre MAVERED: Sticky Profile Card + Blur Stagger for 4 Numbered Point Cards
+  // sobre mi
   gsap.from('.mavered-profile-card', {
     scrollTrigger: {
       trigger: '.about-mavered-section',
@@ -976,7 +964,8 @@ function initGsapScrollAnimations() {
       once: true
     },
     opacity: 0,
-    x: -40,
+    x: isCompactViewport ? 0 : -40,
+    y: isCompactViewport ? 28 : 0,
     duration: 1.0,
     ease: 'power3.out',
     clearProps: 'transform,opacity'
@@ -1011,7 +1000,7 @@ function initGsapScrollAnimations() {
     clearProps: 'transform,opacity'
   });
 
-  // 6.3 Paquetes Plus: 3-Column Staggered Entrance + Stock-Ticker Price Odometer
+  // precios
   gsap.from('.plus-packages-grid .package-card', {
     scrollTrigger: {
       trigger: '.plus-packages-grid',
@@ -1019,9 +1008,9 @@ function initGsapScrollAnimations() {
       once: true
     },
     opacity: 0,
-    y: 65,
-    rotationX: 6,
-    rotationZ: (i) => (i === 0 ? -1.4 : i === 2 ? 1.4 : 0),
+    y: isCompactViewport ? 32 : 65,
+    rotationX: isCompactViewport ? 0 : 6,
+    rotationZ: isCompactViewport ? 0 : (i) => (i === 0 ? -1.4 : i === 2 ? 1.4 : 0),
     transformPerspective: 1000,
     stagger: 0.16,
     duration: 1.0,
@@ -1061,7 +1050,7 @@ function initGsapScrollAnimations() {
     });
   }
 
-  // 6.4 Comparativa Simple: Entrada de las 2 tarjetas + destello en Yectlin
+  // comparativa
   const benchmarkShell = document.querySelector('.benchmark-card-shell');
   const compareCards = document.querySelectorAll('.simple-compare-card');
   if (compareCards.length) {
@@ -1083,7 +1072,7 @@ function initGsapScrollAnimations() {
     });
   }
 
-  // Guarantees Grid
+  // garantias
   gsap.from('.guarantee-card', {
     scrollTrigger: {
       trigger: '.guarantees-grid',
@@ -1098,7 +1087,7 @@ function initGsapScrollAnimations() {
     clearProps: 'transform,opacity'
   });
 
-  // Portfolio Projects
+  // portafolio
   gsap.from('.project-card', {
     scrollTrigger: {
       trigger: '.portfolio-grid',
@@ -1114,9 +1103,7 @@ function initGsapScrollAnimations() {
   });
 }
 
-/* ==========================================================================
-   5. SPOTLIGHT SHADER + MICRO-TILT 3D CON INERCIA (LINEAR / VERCEL GRADE)
-   ========================================================================== */
+// ...
 function initCardSpotlightHover() {
   const spotlightCards = document.querySelectorAll('.package-card, .project-card, .mavered-point-card, .guarantee-card');
   const isTouchDevice = window.matchMedia('(pointer: coarse)').matches;
@@ -1181,15 +1168,13 @@ function initCardSpotlightHover() {
   });
 }
 
-/* ==========================================================================
-   6. BOTONES Y ELEMENTOS MAGNÉTICOS CON PROXIMIDAD (60PX) + PARALLAX INTERNO
-   ========================================================================== */
+// ...
 let magneticItemsList = [];
 
 function refreshMagneticTargets() {
   if (window.matchMedia('(pointer: coarse)').matches || typeof gsap === 'undefined') return;
   const magneticTargets = document.querySelectorAll(
-    '.btn-primary, .btn-nav-cta, .btn-nav-dossier, .btn-project-hybrid-demo, .logo-glyph'
+    '.btn-primary, .btn-nav-cta, .btn-project-hybrid-demo, .logo-glyph'
   );
   magneticItemsList = [];
   magneticTargets.forEach((el) => {
@@ -1234,7 +1219,7 @@ function initMagneticButtons() {
       const dy = my - cy;
       const dist = Math.hypot(dx, dy);
 
-      // Active if within 60px from center OR within padded button footprint for wide CTAs
+      // cerca del boton
       const inRadius = dist < 60;
       const inWidePill = (
         Math.abs(dx) <= rect.width / 2 + 24 &&
@@ -1275,9 +1260,7 @@ function initMagneticButtons() {
   }, { passive: true });
 }
 
-/* ==========================================================================
-   7. LIVE METRICS COUNTER ANIMATION
-   ========================================================================== */
+// ...
 function initMetricsCounter() {
   const metricElements = document.querySelectorAll('.metric-number');
   if (!metricElements.length) return;
@@ -1316,9 +1299,7 @@ function initMetricsCounter() {
   if (metricsStrip) observer.observe(metricsStrip);
 }
 
-/* ==========================================================================
-   8. COTIZADOR MODAL & TIER SELECTION
-   ========================================================================== */
+// ...
 function initModalInteractions() {
   const modal = document.getElementById('quoteModal');
   const openBtns = document.querySelectorAll('[data-open-modal]');
@@ -1362,7 +1343,7 @@ function initModalInteractions() {
     }
   });
 
-  // Handle form submission via WhatsApp & quiet server/local lead capture
+  // enviar cotizacion
   const form = document.getElementById('projectQuoteForm');
   if (form) {
     form.addEventListener('submit', (e) => {
@@ -1389,7 +1370,7 @@ function initModalInteractions() {
         `¡Hola Yectlin (by MAVERED)! 👋\n\nMi nombre es *${name}*.\nEstoy interesado en el *${tier}*.\n\nDetalles del proyecto:\n"${msg}"\n\n¿Podemos revisar mi proyecto por aquí?`
       );
 
-      // WhatsApp direct agency dispatch URL (uses YECTLIN_CONFIG)
+      // abrir wa
       const baseWa = YECTLIN_CONFIG.whatsappNumber 
         ? `https://wa.me/${YECTLIN_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}`
         : 'https://wa.me/';
@@ -1412,9 +1393,7 @@ function initModalInteractions() {
   }
 }
 
-/* ==========================================================================
-   9. MOBILE NAVIGATION MENU
-   ========================================================================== */
+// ...
 function initMobileMenu() {
   const toggleBtn = document.querySelector('.mobile-nav-toggle');
   const drawer = document.querySelector('.mobile-menu-drawer');
@@ -1443,9 +1422,7 @@ function initMobileMenu() {
   });
 }
 
-/* ==========================================================================
-   10. LIVE MEXICO CITY CLOCK IN FOOTER
-   ========================================================================== */
+// ...
 function initLiveClock() {
   const clockElement = document.getElementById('mexicoTimeClock');
   if (!clockElement) return;
@@ -1471,9 +1448,7 @@ function initLiveClock() {
   setInterval(updateClock, 1000);
 }
 
-/* ==========================================================================
-   12. CASE STUDY SLIDE-OVER DRAWER CONTROLLER (DYNAMIC)
-   ========================================================================== */
+// ...
 function initCaseStudyDrawer() {
   const drawer = document.getElementById('caseStudyDrawer');
   const closeBtn = document.getElementById('drawerCloseBtn');
@@ -1570,7 +1545,7 @@ function initCaseStudyDrawer() {
     resumeSmoothScroll();
   }
 
-  // Event delegation for dynamically rendered cards
+  // clic en tarjetas
   document.addEventListener('click', (e) => {
     const drawerTrigger = e.target.closest('[data-open-drawer]');
     if (drawerTrigger) {
@@ -1616,9 +1591,7 @@ function initCaseStudyDrawer() {
   }
 }
 
-/* ==========================================================================
-   13. HERO LIVE CODE TYPEWRITER ENGINE + LIVE COMPILATION STATUS BAR
-   ========================================================================== */
+// ...
 function initHeroCodeTypewriter() {
   const container = document.getElementById('heroCodeBody');
   const replayBtn = document.getElementById('replayTerminalBtn');
@@ -1671,7 +1644,7 @@ function initHeroCodeTypewriter() {
         lineEl.className = 'code-line';
         lineEl.innerHTML = `<span class="line-num">${item.num}</span><span>${item.html}</span><span class="typing-cursor"></span>`;
 
-        // Remove previous cursor
+        // cursor
         const prevCursor = container.querySelector('.typing-cursor');
         if (prevCursor) prevCursor.remove();
 
@@ -1680,7 +1653,7 @@ function initHeroCodeTypewriter() {
         typingTimeout = setTimeout(typeNextLine, 120);
       } else {
         setCompilingState(false);
-        // Keep blinking cursor on last line
+        // cursor final
         const lastCursor = container.querySelector('.typing-cursor');
         if (!lastCursor) {
           const cursorEl = document.createElement('span');
@@ -1693,7 +1666,7 @@ function initHeroCodeTypewriter() {
     typeNextLine();
   }
 
-  // Trigger typewriter immediately on load
+  // iniciar rapido
   setTimeout(runTypewriter, 120);
 
   if (replayBtn) {
@@ -1704,9 +1677,7 @@ function initHeroCodeTypewriter() {
   }
 }
 
-/* ==========================================================================
-   15. FAQ ACCORDION CONTROLLER
-   ========================================================================== */
+// ...
 function initFaqAccordion() {
   const faqBtns = document.querySelectorAll('.faq-question-btn');
   faqBtns.forEach(btn => {
@@ -1716,7 +1687,7 @@ function initFaqAccordion() {
 
       const isOpen = item.classList.contains('is-open');
 
-      // Close other open items
+      // cerrar otras
       document.querySelectorAll('.faq-item.is-open').forEach(openItem => {
         if (openItem !== item) openItem.classList.remove('is-open');
       });
@@ -1726,9 +1697,7 @@ function initFaqAccordion() {
   });
 }
 
-/* ==========================================================================
-   16. FILTRADO DE PROYECTOS ("ÚNETE A NUESTRA FAMILIA")
-   ========================================================================== */
+// ...
 function initPortfolioFilters() {
   const filterBtns = document.querySelectorAll('.portfolio-filter-btn');
   if (!filterBtns.length) return;
@@ -1745,9 +1714,7 @@ function initPortfolioFilters() {
   });
 }
 
-/* ==========================================================================
-   17. SINCRONIZACIÓN EN VIVO DE PRECIOS, TÍTULOS Y CONTACTO (READ-ONLY)
-   ========================================================================== */
+// ...
 function getLiveConfig() {
   const cfg = (currentSiteData && currentSiteData.config) ? currentSiteData.config : {};
   return { ...DEFAULT_PUBLIC_CONFIG, ...cfg };
@@ -1817,9 +1784,7 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
-/* ==========================================================================
-   20. FEATURE 4: PÍLDORA FLOTANTE STICKY DE CONVERSIÓN ("DIRECTO CON MAVERED")
-   ========================================================================== */
+// ...
 function initStickyConversionBar() {
   const bar = document.getElementById('stickyConversionBar');
   const dismissBtn = document.getElementById('stickyDismissBtn');
@@ -1827,7 +1792,7 @@ function initStickyConversionBar() {
 
   if (!bar) return;
 
-  // Sincronizar enlace directo a WhatsApp
+  // wa
   if (waLink) {
     const defaultMsg = encodeURIComponent('¡Hola MAVERED! 👋 Estoy revisando Yectlin y me gustaría consultar disponibilidad para cotizar mi proyecto.');
     const baseWa = YECTLIN_CONFIG.whatsappNumber 
@@ -1836,7 +1801,7 @@ function initStickyConversionBar() {
     waLink.setAttribute('href', `${baseWa}?text=${defaultMsg}`);
   }
 
-  // Comprobar si el usuario la cerró en esta sesión
+  // ocultar si la cerro
   let isDismissed = sessionStorage.getItem('yectlin_sticky_dismissed') === 'true';
 
   function handleScroll() {
@@ -1856,85 +1821,6 @@ function initStickyConversionBar() {
       bar.classList.remove('is-visible');
       isDismissed = true;
       sessionStorage.setItem('yectlin_sticky_dismissed', 'true');
-    });
-  }
-}
-
-/* ==========================================================================
-   21. FEATURE 5: DOSSIER EJECUTIVO // FICHA TÉCNICA DESCARGABLE EN PDF
-   ========================================================================== */
-function initExecutiveDossier() {
-  const modal = document.getElementById('dossierModal');
-  const backdrop = document.getElementById('dossierBackdrop');
-  const closeBtn = document.getElementById('closeDossierBtn');
-  const printBtn = document.getElementById('btnPrintDossier');
-  const dossierWaLink = document.getElementById('dossierWaLink');
-
-  const openTriggers = [
-    document.getElementById('btnNavDossier'),
-    document.getElementById('btnMobileDossier'),
-    document.getElementById('btnFooterDossier'),
-    document.getElementById('stickyDossierBtn')
-  ];
-
-  if (!modal) return;
-
-  function openDossier() {
-    // Cerrar menú móvil si estaba abierto
-    const mobileDrawer = document.querySelector('.mobile-menu-drawer');
-    const mobileToggle = document.querySelector('.mobile-nav-toggle');
-    if (mobileDrawer && mobileDrawer.classList.contains('is-open')) {
-      mobileDrawer.classList.remove('is-open');
-      if (mobileToggle) {
-        mobileToggle.classList.remove('is-active');
-        mobileToggle.setAttribute('aria-expanded', 'false');
-      }
-    }
-
-    modal.classList.add('is-open');
-    pauseSmoothScroll();
-
-    // Actualizar precios en vivo desde config
-    const cfg = getLiveConfig();
-    const t1 = modal.querySelectorAll('[data-price-tier="1"]');
-    const t2 = modal.querySelectorAll('[data-price-tier="2"]');
-    const t3 = modal.querySelectorAll('[data-price-tier="3"]');
-    t1.forEach(el => el.textContent = cfg.tier1Price);
-    t2.forEach(el => el.textContent = cfg.tier2Price);
-    t3.forEach(el => el.textContent = cfg.tier3Price);
-
-    // Sincronizar enlace de WhatsApp dentro del documento
-    if (dossierWaLink) {
-      const waMsg = encodeURIComponent('¡Hola MAVERED! Acabo de revisar la Ficha Técnica / Dossier de Yectlin y me gustaría iniciar una conversación sobre mi proyecto.');
-      const baseWa = YECTLIN_CONFIG.whatsappNumber 
-        ? `https://wa.me/${YECTLIN_CONFIG.whatsappNumber.replace(/[^0-9]/g, '')}`
-        : 'https://wa.me/';
-      dossierWaLink.setAttribute('href', `${baseWa}?text=${waMsg}`);
-    }
-  }
-
-  function closeDossier() {
-    modal.classList.remove('is-open');
-    resumeSmoothScroll();
-  }
-
-  openTriggers.forEach(btn => {
-    if (btn) btn.addEventListener('click', openDossier);
-  });
-
-  if (closeBtn) closeBtn.addEventListener('click', closeDossier);
-  if (backdrop) backdrop.addEventListener('click', closeDossier);
-
-  window.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && modal.classList.contains('is-open')) {
-      closeDossier();
-    }
-  });
-
-  // Disparador de Impresión / Guardar como PDF
-  if (printBtn) {
-    printBtn.addEventListener('click', () => {
-      window.print();
     });
   }
 }

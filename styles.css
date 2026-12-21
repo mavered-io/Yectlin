@@ -1,11 +1,7 @@
-/* ==========================================================================
-   YECTLIN | BY MAVERED Ã¢â‚¬â€ LUXURY ARCHITECTURAL DIGITAL AGENCY
-   Design System: Obsidian & Jade Architectural Luxury
-   Typography: Space Grotesk (Headings) & Plus Jakarta Sans (Body)
-   ========================================================================== */
+/* estilos yectlin xd */
 
 :root {
-  /* Color Palette — Architectural Luxury (Tenochtitlan & Templo Mayor) */
+  /* colores */
   --bg-estuco: #F7F6F2;
   --bg-estuco-soft: #EFECE6;
   --bg-estuco-tint: #FAF9F6;
@@ -17,24 +13,24 @@
   --borde-light: rgba(30, 30, 30, 0.08);
   --borde-dark: rgba(255, 255, 255, 0.1);
 
-  /* Acento Primario: Rojo Carmesí Vivo Templo Mayor (Vibrante y con energía) */
+  /* acento rojo */
   --naranja-tezontle: #E12D39;
   --naranja-tezontle-hover: #F04438;
   --naranja-tezontle-glow: rgba(225, 45, 57, 0.28);
   --naranja-tezontle-subtle: rgba(225, 45, 57, 0.12);
 
-  /* Acento Secundario: Verde Jade Distintivo */
+  /* acento verde */
   --verde-jade: #16A085;
   --verde-jade-hover: #1ABC9C;
   --verde-jade-glow: rgba(22, 160, 133, 0.25);
   --verde-jade-subtle: rgba(22, 160, 133, 0.12);
 
-  /* Glassmorphism */
+  /* vidrio */
   --glass-bg: rgba(247, 246, 242, 0.78);
   --glass-border: rgba(30, 30, 30, 0.06);
   --glass-dark: rgba(30, 30, 30, 0.75);
 
-  /* Sombras de Lujo */
+  /* sombras */
   --sombra-sm: 0 4px 12px rgba(0, 0, 0, 0.04);
   --sombra-md: 0 12px 30px rgba(0, 0, 0, 0.06);
   --sombra-lg: 0 25px 60px rgba(0, 0, 0, 0.09);
@@ -43,13 +39,13 @@
   --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
-  /* Transiciones Suaves */
+  /* tiempos */
   --trans-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
   --trans-smooth: 0.45s cubic-bezier(0.16, 1, 0.3, 1);
   --trans-bounce: 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-/* Base Reset & Box Sizing */
+/* base */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -76,20 +72,20 @@ body {
   cursor: default;
 }
 
-/* Subtle Film Grain Texture Overlay */
+/* grano fondo */
 .grain-overlay {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
   z-index: 999;
   opacity: 0.035;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
 }
 
-/* Container */
+/* contenedor */
 .container {
   width: 90%;
   max-width: 1320px;
@@ -104,7 +100,7 @@ body {
   position: relative;
 }
 
-/* Typography Helpers */
+/* letras */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
   font-weight: 700;
@@ -124,7 +120,7 @@ a {
   text-decoration: none;
 }
 
-/* Badge & Eyebrow Styles */
+/* etiquetas */
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -157,9 +153,7 @@ a {
   50% { transform: scale(1.6); opacity: 0.5; }
 }
 
-/* ==========================================================================
-   NAVBAR (GLASSMORPHISM)
-   ========================================================================== */
+/* text 1 menu arriba */
 .site-header {
   position: fixed;
   top: 0;
@@ -193,12 +187,14 @@ a {
   box-shadow: var(--sombra-md);
 }
 
-/* Logo Brand */
+/* logo */
 .brand-logo {
   display: flex;
   align-items: center;
   gap: 0.55rem;
   text-decoration: none;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .logo-glyph {
@@ -259,9 +255,11 @@ a {
   padding: 0.2rem 0.55rem;
   border-radius: 4px;
   border: 1px solid rgba(225, 45, 57, 0.2);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
-/* Nav Menu Links with Animated Underline */
+/* links menu */
 .nav-links {
   display: flex;
   align-items: center;
@@ -299,11 +297,12 @@ a {
   width: 100%;
 }
 
-/* Action CTA Pill */
+/* boton rojo */
 .nav-actions {
   display: flex;
   align-items: center;
   gap: 1rem;
+  flex-shrink: 0;
 }
 
 .btn-nav-cta {
@@ -359,7 +358,7 @@ a {
   box-shadow: 0 8px 25px rgba(225, 45, 57, 0.5);
 }
 
-/* Mobile Toggle Hamburger */
+/* menu movil */
 .mobile-nav-toggle {
   display: none;
   background: none;
@@ -389,26 +388,34 @@ a {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* Mobile Overlay Menu */
+/* menu cajon */
 .mobile-menu-drawer {
   position: fixed;
   top: 0;
-  right: -100%;
+  right: 0;
   width: 100%;
   max-width: 380px;
-  height: 100vh;
+  height: 100%;
+  max-height: 100dvh;
+  overflow-y: auto;
   background: var(--bg-estuco);
   box-shadow: -10px 0 30px rgba(0,0,0,0.1);
   z-index: 999;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 6rem 2rem 3rem 2rem;
-  transition: right 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  gap: 2rem;
+  padding: 5.5rem 1.75rem 2.5rem;
+  transform: translateX(105%);
+  visibility: hidden;
+  pointer-events: none;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.45s ease;
 }
 
 .mobile-menu-drawer.is-open {
-  right: 0;
+  transform: translateX(0);
+  visibility: visible;
+  pointer-events: auto;
 }
 
 .mobile-menu-links {
@@ -425,9 +432,7 @@ a {
   color: var(--gris-obsidiana);
 }
 
-/* ==========================================================================
-   BUTTONS SYSTEM (Magnetic & Sweep FX)
-   ========================================================================== */
+/* botones xd */
 .btn-primary {
   display: inline-flex;
   align-items: center;
@@ -502,12 +507,10 @@ a {
   box-shadow: 0 10px 28px rgba(22, 160, 133, 0.3);
 }
 
-/* ==========================================================================
-   HERO DINÃƒÂMICO SECTION
-   ========================================================================== */
+/* text 2 inicio hero */
 .hero-section {
   position: relative;
-  min-height: 100vh;
+  min-height: min(100svh, 900px);
   padding-top: 9.5rem;
   padding-bottom: 5rem;
   display: flex;
@@ -519,7 +522,7 @@ a {
               var(--bg-estuco);
 }
 
-/* Canvas de Fondo GeomÃƒÂ©trico / Kinetic Architectural Mesh */
+/* fondo animado */
 #hero-canvas {
   position: absolute;
   top: 0;
@@ -603,7 +606,7 @@ a {
   margin-bottom: 3.5rem;
 }
 
-/* Trust Bar / Clients Banner */
+/* texto confianza */
 .hero-trust-bar {
   display: flex;
   align-items: center;
@@ -646,7 +649,7 @@ a {
   font-weight: 600;
 }
 
-/* Hero Right Column: Architectural Interactive Console Card */
+/* cajita codigo */
 .hero-visual-card {
   position: relative;
   perspective: 1000px;
@@ -713,7 +716,7 @@ a {
   border-radius: 4px;
 }
 
-/* Terminal Code Lines */
+/* lineas codigo */
 .console-body {
   font-family: 'Fira Code', 'Courier New', monospace;
   font-size: 0.86rem;
@@ -737,7 +740,7 @@ a {
 .code-fn { color: #3498DB; }
 .code-com { color: rgba(255, 255, 255, 0.35); font-style: italic; }
 
-/* Interactive Floating Stat Badges on Hero Card */
+/* tarjetitas flotantes */
 .floating-stat-badge {
   position: absolute;
   background: var(--bg-estuco);
@@ -794,9 +797,7 @@ a {
   letter-spacing: 0.05em;
 }
 
-/* ==========================================================================
-   METRICS COUNTER TICKER STRIP
-   ========================================================================== */
+/* numeros xd */
 .metrics-strip {
   position: relative;
   z-index: 5;
@@ -860,9 +861,7 @@ a {
   font-weight: 400;
 }
 
-/* ==========================================================================
-   FILOSOFÃƒÂA Y ESENCIA (EDITORIAL ASIMÃƒâ€°TRICA)
-   ========================================================================== */
+/* text 3 filosofia */
 .filosofia-section {
   padding: 8rem 0;
   background: var(--bg-estuco-soft);
@@ -977,7 +976,7 @@ a {
   color: var(--gris-muted);
 }
 
-/* FilosofÃƒÂ­a Columna Derecha (Puntos de Excelencia) */
+/* pilares */
 .filosofia-content {
   display: flex;
   flex-direction: column;
@@ -1042,9 +1041,7 @@ a {
   line-height: 1.55;
 }
 
-/* ==========================================================================
-   PAQUETES DE SERVICIO (INTERACTIVE CARDS & REACTIVE JADE BORDER)
-   ========================================================================== */
+/* text 4 precios */
 .services-section {
   padding: 9rem 0;
   background: var(--bg-estuco);
@@ -1077,7 +1074,7 @@ a {
   position: relative;
 }
 
-/* Service Card with Reactive Spotlight & Border Effect */
+/* tarjetas */
 .package-card {
   background: #FFFFFF;
   border-radius: 24px;
@@ -1097,7 +1094,7 @@ a {
   box-shadow: 0 24px 50px rgba(0, 0, 0, 0.08), 0 0 25px rgba(22, 160, 133, 0.2);
 }
 
-/* Featured Level 2 Flag (Experiencia DinÃƒÂ¡mica) */
+/* destacado plan 2 */
 .package-card.is-featured {
   background: #FFFFFF;
   border-color: rgba(225, 45, 57, 0.4);
@@ -1158,7 +1155,7 @@ a {
   min-height: 48px;
 }
 
-/* Modern Friendly Price Box */
+/* caja precio */
 .card-price-box {
   background: var(--bg-estuco-soft);
   border: 1px solid rgba(30, 30, 30, 0.08);
@@ -1288,7 +1285,7 @@ a {
   flex-shrink: 0;
 }
 
-/* Feature List */
+/* lista cosas */
 .card-features-list {
   list-style: none;
   display: flex;
@@ -1359,9 +1356,7 @@ a {
   box-shadow: 0 8px 25px var(--naranja-tezontle-glow);
 }
 
-/* ==========================================================================
-   GARANTÃƒÂAS DE TRABAJO (EXECUTIVE INTEGRITY BLOCK)
-   ========================================================================== */
+/* text 5 garantias */
 .guarantees-section {
   padding: 8rem 0;
   background: var(--bg-estuco-soft);
@@ -1432,9 +1427,7 @@ a {
   line-height: 1.55;
 }
 
-/* ==========================================================================
-   PORTAFOLIO ("ÃƒÅ¡NETE A NUESTRA FAMILIA")
-   ========================================================================== */
+/* text 6 portafolio xd */
 .portfolio-section {
   padding: 9rem 0;
   background: var(--bg-estuco);
@@ -1472,7 +1465,7 @@ a {
   overflow: hidden;
 }
 
-/* Visual Canvas Inside Project Cards (Architectural Mockup Render) */
+/* vista previa */
 .project-preview-scene {
   width: 100%;
   height: 100%;
@@ -1489,7 +1482,7 @@ a {
   transform: scale(1.06);
 }
 
-/* Soporte para capturas de pantalla reales (Screenshots locales) */
+/* imagen tarjeta */
 .project-image-box img {
   width: 100%;
   height: 100%;
@@ -1503,7 +1496,7 @@ a {
   transform: scale(1.06);
 }
 
-/* Project Badge Pill & Variantes de Estado */
+/* pill estado */
 .project-badge-pill {
   position: absolute;
   top: 1.2rem;
@@ -1534,7 +1527,7 @@ a {
   box-shadow: 0 0 6px var(--verde-jade);
 }
 
-/* Variante: Prototipo / Laboratorio */
+/* prototipo */
 .project-badge-pill.badge-prototype::before {
   background: #3B82F6;
   box-shadow: 0 0 6px #3B82F6;
@@ -1543,7 +1536,7 @@ a {
   border-color: rgba(59, 130, 246, 0.35);
 }
 
-/* Variante: Sistema Privado / Empresa bajo NDA */
+/* privado */
 .project-badge-pill.badge-private::before {
   background: #F59E0B;
   box-shadow: 0 0 6px #F59E0B;
@@ -1552,7 +1545,7 @@ a {
   border-color: rgba(245, 158, 11, 0.35);
 }
 
-/* Project Info Details */
+/* texto tarjeta */
 .project-info {
   padding: 2.2rem;
   display: flex;
@@ -1626,7 +1619,7 @@ a {
   gap: 0.85rem;
 }
 
-/* Callout Join the Family Banner */
+/* banner final */
 .join-family-banner {
   margin-top: 5rem;
   background: linear-gradient(135deg, var(--gris-obsidiana) 0%, var(--gris-obsidiana-light) 100%);
@@ -1665,9 +1658,7 @@ a {
   max-width: 580px;
 }
 
-/* ==========================================================================
-   FOOTER EJECUTIVO (GRIS OBSIDIANA #1E1E1E)
-   ========================================================================== */
+/* footer abajo */
 .site-footer {
   background: var(--gris-obsidiana);
   color: #FFFFFF;
@@ -1721,7 +1712,7 @@ a {
   transform: translateX(4px);
 }
 
-/* Direct Contact Info */
+/* contacto footer */
 .footer-contact-info {
   display: flex;
   flex-direction: column;
@@ -1745,7 +1736,7 @@ a {
   color: var(--naranja-tezontle);
 }
 
-/* Time & Status Widget in Footer */
+/* reloj cdmx */
 .live-status-pill {
   display: inline-flex;
   align-items: center;
@@ -1767,7 +1758,7 @@ a {
   box-shadow: 0 0 10px #27C93F;
 }
 
-/* Footer Bottom Bar with Signature by MAVERED */
+/* firma abajo */
 .footer-bottom-bar {
   padding-top: 2.5rem;
   display: flex;
@@ -1801,15 +1792,13 @@ a {
   color: var(--naranja-tezontle);
 }
 
-/* ==========================================================================
-   MODAL COTIZADOR / CONTACTO INTERACTIVO
-   ========================================================================== */
+/* modal cotizar xd */
 .modal-overlay {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   background: rgba(18, 18, 18, 0.8);
   backdrop-filter: blur(8px);
   z-index: 10000;
@@ -1915,9 +1904,7 @@ a {
   margin-top: 0.5rem;
 }
 
-/* ==========================================================================
-   RESPONSIVE MEDIA QUERIES (TABLETS & MOBILE)
-   ========================================================================== */
+/* responsive tablet y cel */
 @media (max-width: 1100px) {
   .hero-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -2021,9 +2008,7 @@ a {
   }
 }
 
-/* ==========================================================================
-   MATRIZ COMPARATIVA (YECTLIN VS PLANTILLAS GENÃƒâ€°RICAS)
-   ========================================================================== */
+/* text 7 comparativa */
 .benchmark-section {
   padding: 8rem 0;
   background: var(--bg-estuco);
@@ -2169,15 +2154,13 @@ a {
   }
 }
 
-/* ==========================================================================
-   CASE STUDY DETAIL DRAWER
-   ========================================================================== */
+/* drawer detalles */
 .drawer-backdrop {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   background: rgba(18, 18, 18, 0.65);
   backdrop-filter: blur(8px);
   z-index: 10001;
@@ -2194,21 +2177,27 @@ a {
 .drawer-panel {
   position: fixed;
   top: 0;
-  right: -100%;
+  right: 0;
   width: 100%;
   max-width: 680px;
-  height: 100vh;
+  height: 100%;
+  max-height: 100dvh;
   background: var(--bg-estuco);
   box-shadow: -15px 0 50px rgba(0, 0, 0, 0.3);
   z-index: 10002;
   display: flex;
   flex-direction: column;
-  transition: right 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: translateX(105%);
+  visibility: hidden;
+  pointer-events: none;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.45s ease;
   overflow-y: auto;
 }
 
 .drawer-backdrop.is-open .drawer-panel {
-  right: 0;
+  transform: translateX(0);
+  visibility: visible;
+  pointer-events: auto;
 }
 
 .drawer-header {
@@ -2312,9 +2301,7 @@ a {
   }
 }
 
-/* ==========================================================================
-   FAQ ACCORDION SECTION
-   ========================================================================== */
+/* dudas faq */
 .faq-section {
   padding: 8rem 0;
   background: var(--bg-estuco-soft);
@@ -2392,9 +2379,7 @@ a {
   padding-bottom: 1.8rem;
 }
 
-/* ==========================================================================
-   TERMINAL LIVE TYPEWRITER & REPLAY
-   ========================================================================== */
+/* consola codigo */
 .console-replay-btn {
   display: inline-flex;
   align-items: center;
@@ -2431,9 +2416,7 @@ a {
   50% { opacity: 0; }
 }
 
-/* ==========================================================================
-   BUTTON LIVE PREVIEW ON TIER CARDS
-   ========================================================================== */
+/* boton ver demo */
 .btn-tier-preview {
   width: 100%;
   margin-top: 1rem;
@@ -2471,9 +2454,7 @@ a {
   box-shadow: 0 6px 16px var(--naranja-tezontle-glow);
 }
 
-/* ==========================================================================
-   ACERCA DE MAVERED (SOBRE EL CREADOR)
-   ========================================================================== */
+/* text 8 sobre mi */
 .about-mavered-section {
   padding: 8.5rem 0;
   background: var(--bg-estuco);
@@ -2683,9 +2664,7 @@ a {
   }
 }
 
-/* ==========================================================================
-   INTERACTIVE BUDGET & SCOPE CALCULATOR
-   ========================================================================== */
+/* calculadora */
 .calculator-card-wrap {
   margin-top: 4.5rem;
   background: #FFFFFF;
@@ -2885,7 +2864,7 @@ a {
 
 
 
-/* ===== InformaciÃƒÂ³n extra: Sobre MAVERED ===== */
+/* extra sobre mi */
 .mavered-points-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; }
 .mavered-point-card { display: flex; gap: 1rem; background: #FFFFFF; border: 1px solid rgba(30,30,30,0.08); border-radius: 18px; padding: 1.3rem; transition: transform .35s ease, border-color .3s ease, box-shadow .35s ease; }
 .mavered-point-card:hover { transform: translateY(-6px); border-color: var(--verde-jade); box-shadow: 0 18px 40px rgba(22,160,133,0.12); }
@@ -2906,16 +2885,14 @@ a {
 @media (max-width: 860px) { .mavered-points-grid, .mavered-facts { grid-template-columns: minmax(0, 1fr); } }
 
 
-/* ==========================================================================
-   REDISEÃƒâ€˜O SECCIÃƒâ€œN "SOBRE MAVERED" (mismos colores y animaciones)
-   ========================================================================== */
+/* grid sobre mi */
 .mavered-layout-grid {
   grid-template-columns: 0.85fr 1.15fr;
   gap: 4rem;
   align-items: start;
 }
 
-/* Tarjeta de perfil fija mientras se recorre la informaciÃƒÂ³n */
+/* tarjeta fija */
 .mavered-profile-card {
   position: sticky;
   top: 110px;
@@ -2933,7 +2910,7 @@ a {
   border-left: 3px solid var(--naranja-tezontle);
 }
 
-/* Principios 2x2 con acento superior */
+/* puntos */
 .mavered-points-grid { gap: 1rem; }
 
 .mavered-point-card {
@@ -2944,7 +2921,7 @@ a {
   overflow: hidden;
 }
 
-/* Top accent handled gracefully via clean border highlight without stealing ::before from Spotlight Shader */
+/* acento puntos */
 
 .point-num-badge {
   background: rgba(22, 160, 133, 0.1);
@@ -2958,7 +2935,7 @@ a {
   color: #FFFFFF;
 }
 
-/* Especialidades + proceso */
+/* chips */
 .mavered-extra-block {
   margin-top: 1.25rem;
   padding: 1.6rem 1.7rem;
@@ -2987,7 +2964,7 @@ a {
 .mavered-chip { transition: all 0.25s ease; cursor: default; }
 .mavered-chip:hover { background: var(--verde-jade); color: #FFFFFF; transform: translateY(-2px); }
 
-/* Proceso como lÃƒÂ­nea de tiempo */
+/* pasos */
 .mavered-process { gap: 1.15rem; position: relative; }
 
 .mavered-process::before {
@@ -3003,7 +2980,7 @@ a {
   box-shadow: 0 0 0 4px #FFFFFF;
 }
 
-/* Datos rápidos como franja arquitectónica Estuco + Jade/Tezontle */
+/* datos rapidos */
 .mavered-facts {
   position: relative;
   overflow: hidden;
@@ -3066,9 +3043,7 @@ a {
   .mavered-profile-card { position: relative; top: 0; }
 }
 
-/* ==========================================================================
-   FORMATO PLUS // PRECIOS Y PAQUETES ARQUITECTÃƒâ€œNICOS
-   ========================================================================== */
+/* plus precios */
 .plus-trust-strip {
   display: flex;
   justify-content: center;
@@ -3323,9 +3298,7 @@ a {
   box-shadow: 0 12px 30px rgba(225, 45, 57, 0.4);
 }
 
-/* ==========================================================================
-   PORTAFOLIO // FORMATO SALA DE PRUEBAS & HÃƒÂBRIDO DEMO
-   ========================================================================== */
+/* portafolio filtros */
 .portfolio-filter-bar {
   display: flex;
   justify-content: center;
@@ -3427,719 +3400,19 @@ a {
   transform: translateY(-2px);
 }
 
-/* ==========================================================================
-   FEATURE 4: PÃƒÂLDORA FLOTANTE STICKY DE CONVERSIÃƒâ€œN ("DIRECTO CON MAVERED")
-   ========================================================================== */
-.btn-nav-dossier {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.45rem 0.85rem;
-  background: #FFFFFF;
-  border: 1px solid var(--borde-light);
-  border-radius: 999px;
-  font-size: 0.76rem;
-  font-weight: 700;
-  color: var(--gris-obsidiana);
-  cursor: pointer;
-  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-  will-change: transform;
-}
-
-.btn-nav-dossier .btn-text {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  position: relative;
-  z-index: 2;
-}
-
-.btn-nav-dossier:hover {
-  background: var(--verde-jade);
-  color: #FFFFFF;
-  border-color: var(--verde-jade);
-  box-shadow: 0 6px 18px rgba(22, 160, 133, 0.25);
-}
-
-.footer-dossier-btn {
-  background: none;
-  border: none;
-  padding: 0;
-  color: rgba(255, 255, 255, 0.65);
-  font-size: 0.85rem;
-  cursor: pointer;
-  text-align: left;
-  transition: color 0.2s ease;
-}
-
-.footer-dossier-btn:hover {
-  color: var(--verde-jade);
-  text-decoration: underline;
-}
-
-.sticky-conversion-bar {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-}
-
-.sticky-conversion-bar.is-visible {
-  transform: translateX(-50%) translateY(0);
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-}
-
-.sticky-bar-card {
-  background: rgba(22, 22, 22, 0.94);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 999px;
-  padding: 0.6rem 0.8rem 0.6rem 1.2rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 25px rgba(22, 160, 133, 0.15);
-}
-
-.sticky-left-info {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  min-width: 0;
-}
-
-.sticky-pulse-dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: #10B981;
-  box-shadow: 0 0 10px #10B981;
-  flex-shrink: 0;
-  animation: stickyPulse 2s infinite ease-in-out;
-}
-
-@keyframes stickyPulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.6; transform: scale(1.2); }
-}
-
-.sticky-text-group {
-  min-width: 0;
-  line-height: 1.25;
-}
-
-.sticky-author-name {
-  font-size: 0.84rem;
-  font-weight: 800;
-  color: #FFFFFF;
-  letter-spacing: 0.05em;
-  font-family: var(--font-display);
-}
-
-.sticky-author-name small {
-  font-size: 0.68rem;
-  color: var(--naranja-tezontle);
-  font-weight: 700;
-  text-transform: uppercase;
-}
-
-.sticky-author-sub {
-  font-size: 0.72rem;
-  color: rgba(255, 255, 255, 0.65);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.sticky-actions-group {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-shrink: 0;
-}
-
-.btn-sticky-wa {
-  background: #25D366;
-  color: #000000;
-  font-size: 0.78rem;
-  font-weight: 700;
-  padding: 0.45rem 0.85rem;
-  border-radius: 999px;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  transition: all 0.25s ease;
-}
-
-.btn-sticky-wa:hover {
-  background: #20BD5A;
-  transform: translateY(-1px);
-}
-
-.btn-sticky-quote {
-  background: var(--verde-jade);
-  color: #FFFFFF;
-  font-size: 0.78rem;
-  font-weight: 700;
-  padding: 0.45rem 0.95rem;
-  border-radius: 999px;
-  border: none;
-  cursor: pointer;
-  transition: all 0.25s ease;
-  white-space: nowrap;
-}
-
-.btn-sticky-quote:hover {
-  background: #11816A;
-  transform: translateY(-1px);
-}
-
-.btn-sticky-dossier {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  color: #FFFFFF;
-  font-size: 0.74rem;
-  font-weight: 700;
-  padding: 0.45rem 0.8rem;
-  border-radius: 999px;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  transition: all 0.2s ease;
-}
-
-.btn-sticky-dossier:hover {
-  background: rgba(255, 255, 255, 0.18);
-  border-color: #FFFFFF;
-}
-
-.btn-sticky-dismiss {
-  background: none;
-  border: none;
-  color: rgba(255, 255, 255, 0.4);
-  font-size: 1.2rem;
-  line-height: 1;
-  cursor: pointer;
-  padding: 0 0.4rem;
-  transition: color 0.2s ease;
-}
-
-.btn-sticky-dismiss:hover {
-  color: #FFFFFF;
-}
-
-@media (max-width: 680px) {
-  .sticky-conversion-bar {
-    bottom: 1rem;
-    width: calc(100% - 1.2rem);
-  }
-  .sticky-bar-card {
-    border-radius: 18px;
-    padding: 0.7rem 0.9rem;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.65rem;
-  }
-  .sticky-actions-group {
-    justify-content: space-between;
-  }
-}
-
-/* ==========================================================================
-   FEATURE 5: MODAL DOSSIER EJECUTIVO // FICHA TÃƒâ€°CNICA PDF DESCARGABLE
-   ========================================================================== */
-.dossier-modal-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 99998;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.5rem;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.35s ease, visibility 0.35s ease;
-}
-
-.dossier-modal-overlay.is-open {
-  opacity: 1;
-  visibility: visible;
-}
-
-.dossier-backdrop {
-  position: absolute;
-  inset: 0;
-  background: rgba(15, 15, 15, 0.85);
-  backdrop-filter: blur(14px);
-}
-
-.dossier-window {
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  max-width: 860px;
-  max-height: 90vh;
-  background: #FFFFFF;
-  border-radius: 20px;
-  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.6);
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-
-.dossier-chrome {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1rem 1.6rem;
-  background: var(--gris-obsidiana);
-  color: #FFFFFF;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.dossier-tag {
-  display: block;
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  color: var(--verde-jade);
-}
-
-.dossier-chrome-title {
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: #FFFFFF;
-  margin: 0.15rem 0 0 0;
-}
-
-.dossier-chrome-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-}
-
-.btn-dossier-download {
-  background: var(--verde-jade);
-  color: #FFFFFF;
-  border: none;
-  padding: 0.5rem 1rem;
-  border-radius: 8px;
-  font-size: 0.8rem;
-  font-weight: 700;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  transition: background 0.2s ease, transform 0.2s ease;
-}
-
-.btn-dossier-download:hover {
-  background: #11816A;
-  transform: translateY(-1px);
-}
-
-.dossier-close-btn {
-  background: none;
-  border: none;
-  color: rgba(255, 255, 255, 0.6);
-  font-size: 1.6rem;
-  line-height: 1;
-  cursor: pointer;
-  padding: 0 0.4rem;
-  transition: color 0.2s ease;
-}
-
-.dossier-close-btn:hover {
-  color: #FFFFFF;
-}
-
-.dossier-scroll-viewport {
-  flex: 1;
-  overflow-y: auto;
-  background: #F7F6F2;
-  padding: 2.5rem;
-}
-
-.dossier-document {
-  max-width: 740px;
-  margin: 0 auto;
-  background: #FFFFFF;
-  padding: 3rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-  color: #1F2937;
-  font-family: var(--font-body);
-}
-
-.dossier-header-strip {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 2rem;
-  flex-wrap: wrap;
-}
-
-.dossier-logo {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 0.5rem;
-}
-
-.dossier-logo-glyph {
-  width: 40px;
-  height: 40px;
-  background: linear-gradient(135deg, #E12D39 0%, #F04438 60%, #E65100 100%);
-  color: #FFFFFF;
-  font-weight: 800;
-  font-size: 1.3rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 10px;
-  box-shadow: 0 4px 16px rgba(225, 45, 57, 0.4);
-}
-
-.dossier-brand-name {
-  font-size: 1.45rem;
-  font-weight: 800;
-  font-family: var(--font-display);
-  color: var(--gris-obsidiana);
-  margin: 0;
-  line-height: 1.1;
-}
-
-.dossier-brand-sub {
-  font-size: 0.76rem;
-  font-weight: 700;
-  color: var(--verde-jade);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.dossier-meta-slogan {
-  font-size: 0.82rem;
-  color: #4B5563;
-  margin-top: 0.4rem;
-  max-width: 380px;
-}
-
-.dossier-folio-box {
-  background: #F9FAFB;
-  border: 1px solid #E5E7EB;
-  border-radius: 8px;
-  padding: 0.8rem 1rem;
-  font-size: 0.75rem;
-  color: #374151;
-  line-height: 1.5;
-}
-
-.dossier-divider {
-  border: none;
-  height: 1px;
-  background: #E5E7EB;
-  margin: 2rem 0;
-}
-
-.dossier-section {
-  margin-bottom: 2rem;
-}
-
-.dossier-section-title {
-  font-size: 0.95rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--gris-obsidiana);
-  margin-bottom: 0.8rem;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.dossier-section-title::before {
-  content: '';
-  width: 14px;
-  height: 3px;
-  background: var(--naranja-tezontle);
-  border-radius: 2px;
-}
-
-.dossier-p {
-  font-size: 0.88rem;
-  line-height: 1.6;
-  color: #4B5563;
-  margin-bottom: 1.2rem;
-}
-
-.dossier-pillars-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1rem;
-}
-
-.dossier-pillar-card {
-  background: #F9FAFB;
-  border-left: 3px solid var(--verde-jade);
-  padding: 0.9rem;
-  border-radius: 0 8px 8px 0;
-}
-
-.dossier-pillar-card strong {
-  display: block;
-  font-size: 0.84rem;
-  color: var(--gris-obsidiana);
-  margin-bottom: 0.25rem;
-}
-
-.dossier-pillar-card span {
-  font-size: 0.76rem;
-  color: #6B7280;
-  line-height: 1.4;
-}
-
-.dossier-tiers-table {
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-}
-
-.dossier-tier-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-  padding: 1.2rem;
-  background: #F9FAFB;
-  border: 1px solid #E5E7EB;
-  border-radius: 12px;
-}
-
-.dossier-tier-row.is-featured-row {
-  background: #FFFDFB;
-  border-color: rgba(225, 45, 57, 0.35);
-}
-
-.dossier-tier-main {
-  flex: 1;
-}
-
-.dossier-tier-code {
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  color: var(--verde-jade);
-  margin-bottom: 0.2rem;
-}
-
-.dossier-tier-main h5 {
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--gris-obsidiana);
-  margin: 0 0 0.25rem 0;
-}
-
-.dossier-tier-main p {
-  font-size: 0.82rem;
-  color: #4B5563;
-  line-height: 1.45;
-  margin: 0 0 0.4rem 0;
-}
-
-.dossier-tier-main small {
-  font-size: 0.74rem;
-  color: #6B7280;
-}
-
-.dossier-tier-pricing {
-  text-align: right;
-  flex-shrink: 0;
-}
-
-.dossier-currency {
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: var(--gris-obsidiana);
-}
-
-.dossier-num {
-  font-size: 2rem;
-  font-weight: 800;
-  font-family: var(--font-display);
-  color: var(--gris-obsidiana);
-}
-
-.dossier-mxn {
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: #6B7280;
-}
-
-.dossier-split-tag {
-  font-size: 0.68rem;
-  font-weight: 700;
-  color: var(--verde-jade);
-  background: rgba(22, 160, 133, 0.1);
-  padding: 0.15rem 0.5rem;
-  border-radius: 4px;
-  display: inline-block;
-  margin-top: 0.3rem;
-}
-
-.dossier-cases-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
-}
-
-.dossier-cases-list li {
-  font-size: 0.82rem;
-  color: #4B5563;
-  line-height: 1.5;
-  padding-left: 1.2rem;
-  position: relative;
-}
-
-.dossier-cases-list li::before {
-  content: '\2713';
-  position: absolute;
-  left: 0;
-  color: var(--verde-jade);
-  font-weight: 800;
-}
-
-.dossier-footer-strip {
-  margin-top: 2.5rem;
-  padding-top: 1.8rem;
-  border-top: 1px solid #E5E7EB;
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 1.5rem;
-  flex-wrap: wrap;
-}
-
-.dossier-sig-line {
-  width: 140px;
-  height: 2px;
-  background: var(--gris-obsidiana);
-  margin-bottom: 0.5rem;
-}
-
-.dossier-signature-block strong {
-  display: block;
-  font-size: 0.95rem;
-  letter-spacing: 0.08em;
-}
-
-.dossier-signature-block span {
-  display: block;
-  font-size: 0.76rem;
-  color: #6B7280;
-}
-
-.dossier-signature-block small {
-  font-size: 0.72rem;
-  color: #9CA3AF;
-}
-
-.dossier-contact-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  background: linear-gradient(135deg, #E12D39 0%, #F04438 100%);
-  color: #FFFFFF;
-  padding: 0.65rem 1.2rem;
-  border-radius: 8px;
-  font-size: 0.82rem;
-  font-weight: 700;
-  text-decoration: none;
-  box-shadow: 0 4px 14px rgba(225, 45, 57, 0.35);
-  transition: all 0.25s ease;
-}
-
-.dossier-contact-btn:hover {
-  background: var(--verde-jade);
-}
-
-/* ==========================================================================
-   ESTILOS EXCLUSIVOS PARA IMPRESIÃƒâ€œN Y GUARDAR PDF (@media print)
-   ========================================================================== */
-@media print {
-  /* Ocultar elementos de la web regular */
-  body * {
-    visibility: hidden;
-  }
-
-  /* Mostrar ÃƒÂºnicamente el documento del Dossier */
-  #dossierModal,
-  #dossierPrintArea,
-  #dossierPrintArea * {
-    visibility: visible;
-  }
-
-  #dossierModal {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    background: #FFFFFF;
-    opacity: 1 !important;
-  }
-
-  .dossier-backdrop,
-  .dossier-chrome {
-    display: none !important;
-  }
-
-  .dossier-window {
-    box-shadow: none !important;
-    border: none !important;
-    max-width: 100% !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-
-  .dossier-scroll-viewport {
-    background: #FFFFFF !important;
-    padding: 0 !important;
-    overflow: visible !important;
-  }
-
-  .dossier-document {
-    box-shadow: none !important;
-    padding: 0 !important;
-    max-width: 100% !important;
-  }
-
-  .dossier-contact-btn {
-    border: 1px solid #111111;
-    color: #111111 !important;
-    background: none !important;
-  }
-}
-
-/* ==========================================================================
-   SISTEMA RESPONSIVE INTEGRAL (LAPTOPS, TABLETS Y CELULARES)
-   ========================================================================== */
+/* responsive general xd */
 html, body {
   overflow-x: clip;
   width: 100%;
   max-width: 100%;
 }
 
-/* Evitar que cualquier hijo de CSS Grid o Flexbox desborde el ancho de pantalla */
+section,
+.site-footer {
+  overflow-x: clip;
+}
+
+/* evitar desbordes */
 .hero-grid > *,
 .metrics-grid > *,
 .filosofia-grid > *,
@@ -4151,29 +3424,49 @@ html, body {
 .calc-controls-grid > *,
 .guarantees-grid > *,
 .portfolio-grid > *,
+.simple-compare-grid > *,
 .footer-top-grid > * {
   min-width: 0;
   max-width: 100%;
 }
 
-/* --- 1. Laptops Compactas (max-width: 1180px) --- */
-@media (max-width: 1180px) {
-  .nav-shell {
-    padding: 0.65rem 1.2rem;
+@media (max-width: 1280px) {
+  .floating-stat-badge.stat-top-right {
+    right: -4px;
+    top: -16px;
   }
-  .nav-links {
-    gap: 1.25rem;
-  }
-  .nav-link {
-    font-size: 0.84rem;
+  .floating-stat-badge.stat-bottom-left {
+    left: -4px;
+    bottom: -16px;
   }
 }
 
-/* --- 2. Tablets Horizontales y Pantallas Medianas (max-width: 980px) --- */
+/* laptop chica */
+@media (max-width: 1180px) {
+  .nav-shell {
+    padding: 0.58rem 1rem;
+    gap: 0.65rem;
+  }
+  .nav-links {
+    gap: 0.9rem;
+  }
+  .nav-link {
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+  .nav-actions {
+    gap: 0.55rem;
+  }
+  .btn-nav-cta {
+    padding: 0.56rem 1rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* tablet */
 @media (max-width: 980px) {
   .nav-links,
-  .nav-actions .btn-nav-cta,
-  .nav-actions .btn-nav-dossier {
+  .nav-actions .btn-nav-cta {
     display: none !important;
   }
 
@@ -4211,7 +3504,7 @@ html, body {
   }
 }
 
-/* --- 3. Tablets Verticales y Teléfonos Grandes (max-width: 768px) --- */
+/* celular */
 @media (max-width: 768px) {
   .container,
   .container-wide {
@@ -4265,7 +3558,7 @@ html, body {
   }
 
   .hero-title {
-    font-size: clamp(1.95rem, 7.2vw, 2.6rem);
+    font-size: clamp(1.68rem, 7.2vw, 2.55rem);
     line-height: 1.1;
     margin-bottom: 1.2rem;
     word-wrap: break-word;
@@ -4289,6 +3582,7 @@ html, body {
   .hero-cta-group .btn-primary,
   .hero-cta-group .btn-secondary {
     width: 100%;
+    min-height: 46px;
     justify-content: center;
     padding: 0.9rem 1.2rem;
   }
@@ -4300,7 +3594,7 @@ html, body {
     padding-top: 1.25rem;
   }
 
-  /* Terminal en Móvil: evitar que el código desborde el ancho */
+  /* codigo en movil */
   .hero-visual-card {
     width: 100%;
     max-width: 100%;
@@ -4361,7 +3655,7 @@ html, body {
     padding: 0.8rem 1rem;
   }
 
-  /* Franja de Métricas */
+  /* metricas movil */
   .metrics-strip {
     padding: 1.6rem 1.25rem;
     border-radius: 18px;
@@ -4404,7 +3698,7 @@ html, body {
     font-size: 0.95rem;
   }
 
-  /* Tarjeta Filosofía */
+  /* filosofia movil */
   .filosofia-quote-card {
     padding: 1.85rem 1.35rem;
     border-radius: 20px;
@@ -4426,7 +3720,7 @@ html, body {
     flex-direction: column;
   }
 
-  /* Sobre MAVERED */
+  /* sobre mi movil */
   .mavered-profile-card {
     padding: 1.6rem 1.25rem;
     border-radius: 22px;
@@ -4447,7 +3741,7 @@ html, body {
     padding: 1.2rem;
   }
 
-  /* Paquetes Plus */
+  /* precios movil */
   .plus-tier-card {
     padding: 1.65rem 1.25rem;
     border-radius: 22px;
@@ -4478,17 +3772,17 @@ html, body {
   }
 
   .plus-amount {
-    font-size: 2.35rem;
+    font-size: clamp(2.1rem, 8.2vw, 2.6rem);
   }
 
-  /* Matriz Comparativa (Convertida a tarjetas apiladas limpias en móvil) */
+  /* comparativa movil */
   .benchmark-card-shell {
     padding: 1.6rem 1.15rem;
     border-radius: 22px;
     overflow-x: hidden !important;
   }
 
-  /* Garantías */
+  /* garantias movil */
   .guarantees-wrapper {
     padding: 1.8rem 1.2rem;
     border-radius: 22px;
@@ -4504,14 +3798,14 @@ html, body {
     padding: 1.35rem;
   }
 
-  /* Portafolio & Proyectos */
+  /* portafolio movil */
   .portfolio-grid {
     grid-template-columns: minmax(0, 1fr) !important;
     gap: 1.6rem;
   }
 
   .project-image-box {
-    height: 230px;
+    height: clamp(195px, 52vw, 250px);
   }
 
   .project-info {
@@ -4552,7 +3846,7 @@ html, body {
     font-size: 1.45rem;
   }
 
-  /* FAQ */
+  /* faq movil */
   .faq-question-btn {
     padding: 1.2rem 1.25rem;
     font-size: 0.98rem;
@@ -4564,7 +3858,7 @@ html, body {
     font-size: 0.9rem;
   }
 
-  /* Footer */
+  /* footer movil */
   .site-footer {
     padding: 4rem 0 6rem 0;
   }
@@ -4575,66 +3869,19 @@ html, body {
     padding-bottom: 2.5rem;
   }
 
-  /* Modales en Móvil */
-  .dossier-modal-overlay,
+  /* modales movil */
   .modal-overlay {
-    padding: 0.6rem;
+    padding: 0.65rem;
   }
 
-  .dossier-window {
-    max-height: 94vh;
-    border-radius: 16px;
+  .drawer-panel {
+    max-width: 100%;
   }
 
-  .dossier-chrome {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.75rem;
-    padding: 0.9rem 1.15rem;
-  }
-
-  .dossier-chrome-actions {
-    width: 100%;
-    justify-content: space-between;
-  }
-
-  .dossier-scroll-viewport {
-    padding: 0.85rem;
-  }
-
-  .dossier-document {
-    padding: 1.35rem 1rem;
-  }
-
-  .dossier-header-strip,
-  .dossier-tier-row,
-  .dossier-footer-strip {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1rem;
-  }
-
-  .dossier-tier-pricing {
-    text-align: left;
-    width: 100%;
-    display: flex;
-    align-items: baseline;
-    gap: 0.45rem;
-    flex-wrap: wrap;
-    padding-top: 0.65rem;
-    border-top: 1px dashed #E5E7EB;
-  }
-
-  .dossier-contact-box,
-  .dossier-contact-btn {
-    width: 100%;
-    justify-content: center;
-  }
-
-  /* Modal Cotizador */
+  /* cotizador movil */
   .modal-window {
     padding: 0;
-    max-height: 92vh;
+    max-height: 92dvh;
     overflow-y: auto;
     border-radius: 20px;
   }
@@ -4646,9 +3893,17 @@ html, body {
   .modal-body {
     padding: 0 1.25rem 1.4rem 1.25rem;
   }
+
+  .btn-card-select,
+  .plus-select-btn,
+  .btn-project-hybrid-demo,
+  .portfolio-filter-btn,
+  .faq-question-btn {
+    min-height: 44px;
+  }
 }
 
-/* --- 4. Celulares Compactos (max-width: 480px) --- */
+/* celular chico */
 @media (max-width: 480px) {
   .container,
   .container-wide {
@@ -4726,58 +3981,17 @@ html, body {
     padding: 0.45rem 0.75rem;
   }
 
-  /* Barra de filtros con scroll horizontal táctil suave */
+  /* filtros adaptables */
   .portfolio-filter-bar {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    justify-content: flex-start;
-    padding-bottom: 0.4rem;
-    -webkit-overflow-scrolling: touch;
+    flex-wrap: wrap;
+    overflow-x: visible;
+    justify-content: center;
+    gap: 0.45rem;
   }
 
   .portfolio-filter-btn {
-    flex-shrink: 0;
     font-size: 0.76rem;
-    padding: 0.45rem 0.9rem;
-  }
-
-  /* Barra Flotante Inferior Compacta */
-  .sticky-conversion-bar {
-    bottom: 0.5rem;
-    width: calc(100% - 1rem);
-  }
-
-  .sticky-bar-card {
-    padding: 0.6rem 0.75rem;
-    border-radius: 16px;
-    gap: 0.5rem;
-  }
-
-  .sticky-actions-group {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 0.4rem;
-    width: 100%;
-  }
-
-  .btn-sticky-wa,
-  .btn-sticky-quote {
-    justify-content: center;
-    text-align: center;
-    width: 100%;
-    font-size: 0.73rem;
-    padding: 0.45rem 0.4rem;
-  }
-
-  .btn-sticky-dossier {
-    grid-column: 1 / 2;
-    justify-content: center;
-    font-size: 0.72rem;
-  }
-
-  .btn-sticky-dismiss {
-    grid-column: 2 / 3;
-    justify-self: end;
+    padding: 0.45rem 0.85rem;
   }
 
   .footer-bottom-bar {
@@ -4787,9 +4001,71 @@ html, body {
   }
 }
 
-/* ==========================================================================
-   SELLO DE AUTORÍA YECTLIN EN PÁGINAS DE CLIENTES (NAVBAR + FOOTER + KIT)
-   ========================================================================== */
+/* celulares muy chicos (320px - 390px) */
+@media (max-width: 390px) {
+  .container,
+  .container-wide {
+    padding-left: 0.8rem !important;
+    padding-right: 0.8rem !important;
+  }
+
+  .hero-title {
+    font-size: clamp(1.5rem, 7.6vw, 2rem);
+  }
+
+  .hero-description {
+    font-size: 0.92rem;
+  }
+
+  .console-terminal {
+    padding: 0.95rem 0.8rem;
+  }
+
+  .console-body {
+    font-size: 0.68rem;
+  }
+
+  .filosofia-quote-card,
+  .plus-tier-card,
+  .guarantees-wrapper,
+  .benchmark-card-shell {
+    padding: 1.25rem 0.95rem;
+  }
+
+  .mavered-profile-card,
+  .mavered-extra-block,
+  .mavered-point-card {
+    padding: 1.05rem;
+  }
+
+  .mavered-chip {
+    font-size: 0.76rem;
+    white-space: normal;
+  }
+
+  .auto-mock-canvas {
+    padding: 1rem;
+  }
+
+  .auto-mock-title {
+    font-size: 1.12rem;
+  }
+
+  .auto-mock-bars {
+    gap: 0.35rem;
+  }
+
+  .drawer-header {
+    padding: 1.25rem 1rem 0.95rem;
+  }
+
+  .drawer-body {
+    padding: 1.15rem 1rem;
+    gap: 1.4rem;
+  }
+}
+
+/* sellos yectlin xd */
 .yectlin-creator-top-ribbon {
   position: relative;
   background: #141414;
@@ -4867,7 +4143,7 @@ html, body {
   flex-shrink: 0;
 }
 
-/* Cápsula Decorativa dentro del Navbar del Cliente */
+/* sello navbar */
 .yectlin-nav-creator-pill {
   display: inline-flex;
   align-items: center;
@@ -4896,7 +4172,7 @@ html, body {
   place-items: center;
 }
 
-/* Bloque Inferior de Autoría en Pie de Página (Footer del Cliente) */
+/* sello footer */
 .yectlin-creator-footer-block {
   background: #121318;
   color: #F7F6F2;
@@ -4995,7 +4271,7 @@ html, body {
   font-weight: 700;
 }
 
-/* Tarjeta Showcase del Sello en la sección Portafolio */
+/* tarjeta sello */
 .yectlin-signature-showcase-card {
   margin-top: 3.5rem;
   background: #FFFFFF;
@@ -5138,11 +4414,9 @@ html, body {
 }
 
 
-/* ==========================================================================
-   MOTION & INTERACTION ENGINE // LENIS, SPOTLIGHT 3D, HERO CONSOLE & SCROLL CHOREOGRAPHY
-   ========================================================================== */
+/* animaciones y scroll xd */
 
-/* 1. Lenis Smooth Scroll Base */
+/* lenis */
 html.lenis,
 html.lenis body {
   height: auto;
@@ -5160,26 +4434,25 @@ html.lenis body {
   overflow: clip;
 }
 
-/* Prevent nav crowding on medium laptop screens */
+/* menu pantallas medianas */
 @media (max-width: 1280px) and (min-width: 981px) {
   .nav-shell {
-    padding: 0.65rem 1.2rem;
-    gap: 0.8rem;
+    padding: 0.6rem 1.05rem;
+    gap: 0.7rem;
   }
   .nav-links {
-    gap: 1.15rem;
+    gap: 1rem;
   }
   .nav-link {
-    font-size: 0.86rem;
+    font-size: 0.83rem;
     white-space: nowrap;
   }
-  .btn-nav-cta,
-  .btn-nav-dossier {
+  .btn-nav-cta {
     white-space: nowrap;
   }
 }
 
-/* 3D Line Reveal Architecture on Hero Title */
+/* hero lineas */
 .hero-title {
   perspective: 950px;
 }
@@ -5191,7 +4464,7 @@ html.lenis body {
   will-change: transform, opacity;
 }
 
-/* Magnetic Text Inner Layer */
+/* botones texto */
 .logo-glyph .btn-text {
   display: grid;
   place-items: center;
@@ -5204,12 +4477,11 @@ html.lenis body {
 
 .btn-primary .btn-text,
 .btn-nav-cta .btn-text,
-.btn-nav-dossier .btn-text,
 .btn-project-hybrid-demo .btn-text {
   will-change: transform;
 }
 
-/* 3. Terminal Live Compilation Status Bar */
+/* barra estado codigo */
 .console-status-bar {
   margin-top: 1.35rem;
   padding-top: 0.9rem;
@@ -5276,7 +4548,7 @@ html.lenis body {
   50% { opacity: 0.35; transform: scale(0.84); }
 }
 
-/* 4. Linear / Vercel Spotlight Shader (Surface Radial + 1px Specular Masked Border) */
+/* brillo tarjetas */
 .package-card,
 .project-card,
 .mavered-point-card,
@@ -5359,7 +4631,7 @@ html.lenis body {
   opacity: 1;
 }
 
-/* 3D Physics Card Perspective Hints */
+/* 3d tarjetas */
 .plus-packages-grid,
 .portfolio-grid {
   perspective: 1400px;
@@ -5371,7 +4643,7 @@ html.lenis body {
   will-change: transform;
 }
 
-/* Liquid Sheen Diagonal Sweep on Tier 02 Flagship Card */
+/* destello plan 2 */
 .package-card .tier-liquid-sheen {
   position: absolute;
   top: -40%;
@@ -5410,7 +4682,7 @@ html.lenis body {
   }
 }
 
-/* Luminous Pulse on Tier 02 Recommended Badge */
+/* pulso badge */
 .plus-flag-ribbon {
   animation: flagshipBadgePulse 2.6s ease-in-out infinite;
 }
@@ -5424,7 +4696,7 @@ html.lenis body {
   }
 }
 
-/* 5. Scroll Choreography Enhancements */
+/* animacion scroll */
 .filosofia-body-quote .scrub-word {
   display: inline-block;
   opacity: 0.25;
@@ -5436,7 +4708,7 @@ html.lenis body {
   display: inline-block;
 }
 
-/* Benchmark Yectlin Highlight */
+/* comparativa highlight */
 .simple-compare-card.is-yectlin::after {
   content: '';
   position: absolute;
@@ -5478,10 +4750,8 @@ html.lenis body {
   }
 }
 
-/* ==========================================================================
-   PORTAFOLIO DINÁMICO // AUTO MOCKUPS & ESTADOS
-   ========================================================================== */
-/* Auto-Generated Architectural Website Mockup (when custom projects have no image) */
+/* portafolio tarjetas auto */
+/* mockup automatico */
 .project-preview-auto {
   width: 100%;
   height: 100%;
@@ -5601,7 +4871,7 @@ html.lenis body {
   border-radius: 24px;
 }
 
-/* Bloques claros de costo estimado y explicación técnica */
+/* bloques precio y lock */
 .plus-tech-why {
   margin: 1rem 0 1.25rem;
   padding: 0.9rem 1rem;
